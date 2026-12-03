@@ -7,7 +7,7 @@
     "studio": "npx remotion studio",
     "build": "node scripts/render.mjs",
     "prepare-timeline": "node scripts/prepare-timeline.mjs",
-    "render:cli": "npx remotion render src/index.ts SplitMemeCompilation out/video.mp4"
+    "render:cli": "npx remotion render src/index.ts SplitMemeCompilation E:\\remotion-media\\output\\video.mp4"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.548",

@@ -2,29 +2,316 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "defaultImageDurationSec": 4,
-  "defaultMinDurationSec": 3,
-  "defaultMaxDurationSec": 15,
-  "fadeFrames": 8,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 4,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
   "showProgressBar": true,
   "showCounterBadge": true,
   "segments": [
     {
-      "poster": "posters/sample-poster-1.png",
-      "meme": "memes/sample-meme-1.mp4",
-      "title": "Sample Movie #1",
-      "caption": "Left stays fixed while the meme plays on the right!",
-      "textPosition": "bottom",
-      "textAnimation": "pop"
+      "poster": "posters/Salman Khan/hit/ready_2011.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
+      "title": "Ready (2011)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹185 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
     },
     {
-      "poster": "posters/sample-poster-2.png",
-      "meme": "memes/sample-meme-2.png",
-      "title": "Sample Movie #2",
-      "caption": "Image memes work too — auto-timed with slide-up text",
-      "durationSec": 3,
-      "textPosition": "top",
-      "textAnimation": "slide-up"
+      "poster": "posters/Salman Khan/hit/bodyguard_2011.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-got-tensioed.mp4",
+      "title": "Bodyguard (2011)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹230 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/ek_tha_tiger_2012.jpg",
+      "meme": "memes/Salman Khan/mp4/swagat-to-karo-hamara-salman-khan.mp4",
+      "title": "Ek Tha Tiger (2012)",
+      "durationSec": 6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹320 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/dabangg_2_2012.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
+      "title": "Dabangg 2 (2012)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹55 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹265 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/jai_ho_2014.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-funny-laughing.mp4",
+      "title": "Jai Ho (2014)",
+      "durationSec": 4.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹70 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹186 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / SEMI-HIT",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/kick_2014.jpg",
+      "meme": "memes/Salman Khan/mp4/botal-ka-nasha-salman-khan.mp4",
+      "title": "Kick (2014)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹378 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/bajrangi_bhaijaan_2015.jpg",
+      "meme": "memes/Salman Khan/mp4/swagat-to-karo-hamara-salman-khan.mp4",
+      "title": "Bajrangi Bhaijaan (2015)",
+      "durationSec": 6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹922 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/prem_ratan_dhan_payo_2015.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
+      "title": "Prem Ratan Dhan Payo (2015)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹406 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/sultan_2016.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
+      "title": "Sultan (2016)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹80 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹628 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/tubelight_2017.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-in-jail.mp4",
+      "title": "Tubelight (2017)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹211 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVG / FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/tiger_zinda_hai_2017.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
+      "title": "Tiger Zinda Hai (2017)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹565 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/race_3_2018.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-funny-laughing.mp4",
+      "title": "Race 3 (2018)",
+      "durationSec": 4.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹170 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹303 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/bharat_2019.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
+      "title": "Bharat (2019)",
+      "durationSec": 4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹130 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹325 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI-HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/dabangg_3_2019.jpg",
+      "meme": "memes/Salman Khan/mp4/mazak-udaoge-salman-khan.mp4",
+      "title": "Dabangg 3 (2019)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹178 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹217.85 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/radhe_2021.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-laughing.mp4",
+      "title": "Radhe (2021)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹18 Cr (OTT)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / OTT",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/antim_the_final_truth_2021.jpg",
+      "meme": "memes/Salman Khan/mp4/main-aa-jau-kya-salman-khan.mp4",
+      "title": "Antim (2021)",
+      "durationSec": 4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹45 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹59 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/kisi_ka_bhai_kisi_ki_jaan_2023.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-laughing.mp4",
+      "title": "Kisi Ka Bhai Kisi Ki Jaan (2023)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹140 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹182 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hit/tiger_3_2023.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-got-tensioed.mp4",
+      "title": "Tiger 3 (2023)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹300 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹466 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/flop/sikandar_2025.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-in-jail.mp4",
+      "title": "Sikandar (2025)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹200 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹176 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER / FLOP",
+        "verdictTone": "flop"
+      }
     }
   ]
 }

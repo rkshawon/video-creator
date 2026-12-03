@@ -3,6 +3,17 @@ import { z } from 'zod';
 export const FitModeSchema = z.enum(['contain-blur', 'cover', 'contain']);
 export const TextPositionSchema = z.enum(['top', 'bottom', 'center']);
 export const TextAnimationSchema = z.enum(['pop', 'slide-up', 'typewriter', 'fade']);
+export const VerdictToneSchema = z.enum(['flop', 'average', 'hit', 'blockbuster']);
+
+export const PosterStatsSchema = z.object({
+  budget: z.string().min(1),
+  earning: z.string().min(1),
+  verdict: z.string().min(1),
+  verdictTone: VerdictToneSchema.optional(),
+  budgetLabel: z.string().optional(),
+  earningLabel: z.string().optional(),
+  verdictLabel: z.string().optional(),
+});
 
 export const SegmentInputSchema = z.object({
   /** Path relative to public/ (e.g. "posters/01.jpg") or full http(s) URL */
@@ -15,6 +26,10 @@ export const SegmentInputSchema = z.object({
   title: z.string().optional(),
   /** Animated caption shown during this segment */
   caption: z.string().optional(),
+  /** Optional movie financial stats & verdict shown on the left (poster) half */
+  stats: PosterStatsSchema.optional(),
+  /** Where the caption spans: full width or right (meme) half only */
+  textScope: z.enum(['full', 'right']).optional(),
   /** Fixed segment duration in seconds; omit/null to auto-match meme video length */
   durationSec: z.number().positive().nullable().optional(),
   /** Clamp auto-detected duration when durationSec is omitted */
@@ -51,6 +66,8 @@ export const TimelineConfigSchema = z.object({
 export type FitMode = z.infer<typeof FitModeSchema>;
 export type TextPosition = z.infer<typeof TextPositionSchema>;
 export type TextAnimation = z.infer<typeof TextAnimationSchema>;
+export type VerdictTone = z.infer<typeof VerdictToneSchema>;
+export type PosterStats = z.infer<typeof PosterStatsSchema>;
 export type SegmentInput = z.infer<typeof SegmentInputSchema>;
 export type TimelineConfig = z.infer<typeof TimelineConfigSchema>;
 

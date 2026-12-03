@@ -2,8 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const postersDir = path.join(root, 'public', 'posters');
-const memesDir = path.join(root, 'public', 'memes');
+const mediaDir = process.env.REMOTION_MEDIA_DIR || 'E:\\remotion-media\\input';
+const postersDir = path.join(mediaDir, 'posters');
+const memesDir = path.join(mediaDir, 'memes');
 const timelinePath = path.join(root, 'timeline.json');
 
 const IMAGE_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif']);
@@ -21,7 +22,7 @@ const posters = listSorted(postersDir, IMAGE_EXTS);
 const memes = listSorted(memesDir, MEDIA_EXTS);
 
 if (posters.length === 0 || memes.length === 0) {
-  console.error('Put poster images in public/posters/ and memes in public/memes/ first.');
+  console.error(`Put poster images in ${postersDir} and memes in ${memesDir} first.`);
   process.exit(1);
 }
 

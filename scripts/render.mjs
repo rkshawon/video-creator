@@ -9,9 +9,15 @@ process.env.TEMP = tempDir;
 process.env.TMP = tempDir;
 
 const root = process.cwd();
+const mediaDir = process.env.REMOTION_MEDIA_DIR || 'E:\\remotion-media\\input';
+const defaultOutputDir = process.env.REMOTION_OUTPUT_DIR || 'E:\\remotion-media\\output';
 const timelinePath = path.join(root, 'timeline.json');
-const outArg = process.argv[2] || path.join('out', 'video.mp4');
-const outputLocation = path.isAbsolute(outArg) ? outArg : path.join(root, outArg);
+const outArg = process.argv[2];
+const outputLocation = outArg
+  ? path.isAbsolute(outArg)
+    ? outArg
+    : path.join(defaultOutputDir, outArg)
+  : path.join(defaultOutputDir, 'video.mp4');
 fs.mkdirSync(path.dirname(outputLocation), { recursive: true });
 
 const timeline = JSON.parse(fs.readFileSync(timelinePath, 'utf8'));
@@ -19,9 +25,10 @@ const timeline = JSON.parse(fs.readFileSync(timelinePath, 'utf8'));
 console.log('1/4 Ensuring Remotion browser (stored in E:\\ProgramData\\remotion-browser)...');
 await ensureBrowser();
 
-console.log('2/4 Bundling Remotion project...');
+console.log(`2/4 Bundling Remotion project (media dir: ${mediaDir})...`);
 const serveUrl = await bundle({
   entryPoint: path.join(root, 'src', 'index.ts'),
+  publicDir: mediaDir,
 });
 
 console.log('3/4 Resolving segment durations & composition metadata...');

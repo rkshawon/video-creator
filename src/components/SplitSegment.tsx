@@ -1,8 +1,16 @@
 import React from 'react';
-import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import type { ResolvedSegment } from '../types';
 import { AnimatedText } from './AnimatedText';
 import { MediaPane } from './MediaPane';
+import { PosterDetailsCard } from './PosterDetailsCard';
+
+function resolvePosterSrc(src: string): string {
+  if (/^https?:\/\//i.test(src) || src.startsWith('data:')) {
+    return src;
+  }
+  return staticFile(src.replace(/^\/+/, ''));
+}
 
 interface SplitSegmentProps {
   segment: ResolvedSegment;
@@ -24,6 +32,8 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
   const frame = useCurrentFrame();
   const { durationInFrames } = segment;
   const accentColor = segment.accentColor ?? '#facc15';
+  const hasStats = Boolean(segment.stats);
+  const textScope = segment.textScope ?? (hasStats ? 'right' : 'full');
 
   const effectiveFade = Math.min(fadeFrames, Math.floor(durationInFrames / 4));
   const fadeOpacity =
@@ -43,7 +53,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#09090b', opacity: fadeOpacity }}>
-      {/* Left 50%: Fixed Poster Image */}
+      {/* Left 50%: Fixed Poster Image (+ optional financial stats card) */}
       <div
         style={{
           position: 'absolute',
@@ -51,14 +61,76 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
           top: 0,
           width: '50%',
           height: '100%',
+          overflow: 'hidden',
         }}
       >
-        <MediaPane
-          src={segment.poster}
-          mediaType="image"
-          fit={segment.posterFit ?? 'contain-blur'}
-          segmentDurationFrames={durationInFrames}
-        />
+        {hasStats && segment.stats ? (
+          <AbsoluteFill style={{ backgroundColor: '#09090b' }}>
+            <Img
+              src={resolvePosterSrc(segment.poster)}
+              style={{
+                position: 'absolute',
+                inset: 0,
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                filter: 'blur(28px) brightness(0.35)',
+                transform: 'scale(1.12)',
+              }}
+            />
+            <div
+              style={{
+                position: 'relative',
+                zIndex: 2,
+                width: '100%',
+                height: '100%',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                padding: '36px 40px 144px',
+                boxSizing: 'border-box',
+              }}
+            >
+              <div
+                style={{
+                  flex: 1,
+                  minHeight: 0,
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  paddingBottom: 22,
+                }}
+              >
+                <Img
+                  src={resolvePosterSrc(segment.poster)}
+                  style={{
+                    maxWidth: '100%',
+                    maxHeight: '100%',
+                    objectFit: 'contain',
+                    borderRadius: 16,
+                    boxShadow: '0 20px 50px rgba(0, 0, 0, 0.7)',
+                    border: '2px solid rgba(255, 255, 255, 0.16)',
+                  }}
+                />
+              </div>
+
+              <PosterDetailsCard
+                title={segment.title}
+                stats={segment.stats}
+                accentColor={accentColor}
+              />
+            </div>
+          </AbsoluteFill>
+        ) : (
+          <MediaPane
+            src={segment.poster}
+            mediaType="image"
+            fit={segment.posterFit ?? 'contain-blur'}
+            segmentDurationFrames={durationInFrames}
+          />
+        )}
       </div>
 
       {/* Right 50%: Meme (Video or Image) */}
@@ -98,7 +170,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
       />
 
       {/* Segment Counter Badge */}
-      {showCounterBadge && (
+      {showCounterBadge && total > 1 && (
         <div
           style={{
             position: 'absolute',
@@ -119,14 +191,15 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
         </div>
       )}
 
-      {/* Animated Text Overlay */}
+      {/* Animated Text Overlay (skip duplicate title badge if PosterDetailsCard already displays it) */}
       <AnimatedText
-        title={segment.title}
+        title={hasStats ? undefined : segment.title}
         caption={segment.caption}
         durationInFrames={durationInFrames}
         position={segment.textPosition ?? 'bottom'}
         animation={segment.textAnimation ?? 'pop'}
         accentColor={accentColor}
+        scope={textScope}
       />
 
       {/* Segment Progress Bar */}

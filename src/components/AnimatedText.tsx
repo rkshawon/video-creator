@@ -9,6 +9,7 @@ interface AnimatedTextProps {
   position?: TextPosition;
   animation?: TextAnimation;
   accentColor?: string;
+  scope?: 'full' | 'right';
 }
 
 export const AnimatedText: React.FC<AnimatedTextProps> = ({
@@ -18,6 +19,7 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
   position = 'bottom',
   animation = 'pop',
   accentColor = '#facc15',
+  scope = 'full',
 }) => {
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
@@ -72,7 +74,7 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
     visibleCaption = caption.slice(0, charCount);
   }
 
-  const fontSizeScale = width / 1920;
+  const fontSizeScale = (width / 1920) * (scope === 'right' ? 0.84 : 1);
   const titleFontSize = Math.round(28 * fontSizeScale);
   const captionFontSize = Math.round(44 * fontSizeScale);
 
@@ -87,13 +89,13 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
     <div
       style={{
         position: 'absolute',
-        left: 0,
+        left: scope === 'right' ? '50%' : 0,
         right: 0,
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        paddingLeft: 64,
-        paddingRight: 64,
+        paddingLeft: scope === 'right' ? 36 : 64,
+        paddingRight: scope === 'right' ? 36 : 64,
         pointerEvents: 'none',
         zIndex: 20,
         opacity,
