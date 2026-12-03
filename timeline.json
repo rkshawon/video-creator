@@ -1,0 +1,30 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 3,
+  "defaultMaxDurationSec": 15,
+  "fadeFrames": 8,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/sample-poster-1.png",
+      "meme": "memes/sample-meme-1.mp4",
+      "title": "Sample Movie #1",
+      "caption": "Left stays fixed while the meme plays on the right!",
+      "textPosition": "bottom",
+      "textAnimation": "pop"
+    },
+    {
+      "poster": "posters/sample-poster-2.png",
+      "meme": "memes/sample-meme-2.png",
+      "title": "Sample Movie #2",
+      "caption": "Image memes work too — auto-timed with slide-up text",
+      "durationSec": 3,
+      "textPosition": "top",
+      "textAnimation": "slide-up"
+    }
+  ]
+}

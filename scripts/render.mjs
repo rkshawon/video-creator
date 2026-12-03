@@ -1,0 +1,54 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { bundle } from '@remotion/bundler';
+import { ensureBrowser, renderMedia, selectComposition } from '@remotion/renderer';
+
+const tempDir = 'E:\\ProgramData\\npm-tmp';
+fs.mkdirSync(tempDir, { recursive: true });
+process.env.TEMP = tempDir;
+process.env.TMP = tempDir;
+
+const root = process.cwd();
+const timelinePath = path.join(root, 'timeline.json');
+const outArg = process.argv[2] || path.join('out', 'video.mp4');
+const outputLocation = path.isAbsolute(outArg) ? outArg : path.join(root, outArg);
+fs.mkdirSync(path.dirname(outputLocation), { recursive: true });
+
+const timeline = JSON.parse(fs.readFileSync(timelinePath, 'utf8'));
+
+console.log('1/4 Ensuring Remotion browser (stored in E:\\ProgramData\\remotion-browser)...');
+await ensureBrowser();
+
+console.log('2/4 Bundling Remotion project...');
+const serveUrl = await bundle({
+  entryPoint: path.join(root, 'src', 'index.ts'),
+});
+
+console.log('3/4 Resolving segment durations & composition metadata...');
+const composition = await selectComposition({
+  serveUrl,
+  id: 'SplitMemeCompilation',
+  inputProps: {
+    config: timeline,
+    resolvedSegments: [],
+  },
+});
+
+const totalSeconds = (composition.durationInFrames / composition.fps).toFixed(2);
+console.log(
+  `4/4 Rendering ${composition.width}x${composition.height} @ ${composition.fps}fps (${composition.durationInFrames} frames = ${totalSeconds}s) -> ${outputLocation}`,
+);
+
+await renderMedia({
+  composition,
+  serveUrl,
+  codec: 'h264',
+  outputLocation,
+  inputProps: composition.props,
+  onProgress: ({ progress }) => {
+    const pct = Math.round(progress * 100);
+    process.stdout.write(`\rProgress: ${pct}%`);
+  },
+});
+
+console.log(`\nDone! Video saved to: ${outputLocation}`);

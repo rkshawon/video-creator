@@ -1,0 +1,28 @@
+# Dependencies & Remotion browser cache
+node_modules/
+.remotion/
+
+# Rendered outputs & build artifacts
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uncomment below if you don't want input posters/memes tracked in Git
+# public/posters/*
+# public/memes/*
+# !public/**/.gitkeep

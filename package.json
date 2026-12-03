@@ -1,0 +1,27 @@
+{
+  "name": "remotion-video-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated 50/50 split-screen poster + meme video generator with animated text using Remotion",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "build": "node scripts/render.mjs",
+    "prepare-timeline": "node scripts/prepare-timeline.mjs",
+    "render:cli": "npx remotion render src/index.ts SplitMemeCompilation out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.548",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}
