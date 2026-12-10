@@ -1,0 +1,237 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Cristiano Ronaldo/01_euro_2004.jpg",
+      "meme": "memes/Cristiano Ronaldo/01_ronaldo_sad_look.mp4",
+      "title": "UEFA Euro 2004",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "6M • 2G 2A",
+        "earningLabel": "Finish",
+        "earning": "Final Loss",
+        "verdictLabel": "Verdict",
+        "verdict": "HEARTBREAK",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/02_wc_2006.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "World Cup 2006",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "6M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Semi-Final (4th)",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/03_euro_2008.jpg",
+      "meme": "memes/Cristiano Ronaldo/03_ronaldo_understand_me.mp4",
+      "title": "UEFA Euro 2008",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "3M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Quarter-Finals",
+        "verdictLabel": "Verdict",
+        "verdict": "EARLY EXIT",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/04_wc_2010.jpg",
+      "meme": "memes/Cristiano Ronaldo/04_ronaldo_dont_care_fifa.mp4",
+      "title": "World Cup 2010",
+      "durationSec": 3.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "4M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Round of 16",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/05_euro_2012.jpg",
+      "meme": "memes/Cristiano Ronaldo/05_ronaldo_tough_mission.mp4",
+      "title": "UEFA Euro 2012",
+      "durationSec": 4.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 3G 0A",
+        "earningLabel": "Finish",
+        "earning": "Semi-Final (Pen)",
+        "verdictLabel": "Verdict",
+        "verdict": "SO CLOSE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/06_wc_2014.jpg",
+      "meme": "memes/Cristiano Ronaldo/06_ronaldo_crying_pitch.mp4",
+      "title": "World Cup 2014",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "3M • 1G 0A",
+        "earningLabel": "Finish",
+        "earning": "Group Stage",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/07_euro_2016.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "UEFA Euro 2016",
+      "durationSec": 4.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "7M • 3G 2A",
+        "earningLabel": "Finish",
+        "earning": "🏆 CHAMPIONS",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/08_wc_2018.jpg",
+      "meme": "memes/Cristiano Ronaldo/08_ronaldo_laugh_concentrao.mp4",
+      "title": "World Cup 2018",
+      "durationSec": 4.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "4M • 4G 0A",
+        "earningLabel": "Finish",
+        "earning": "R16 (Spain 3G)",
+        "verdictLabel": "Verdict",
+        "verdict": "CLUTCH HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/09_nations_league_2019.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "Nations League 2019",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "2M • 3G 0A",
+        "earningLabel": "Finish",
+        "earning": "🏆 CHAMPIONS",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/10_euro_2020.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "UEFA Euro 2020",
+      "durationSec": 4.0,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "4M • 5G 1A",
+        "earningLabel": "Award",
+        "earning": "🥇 Golden Boot",
+        "verdictLabel": "Verdict",
+        "verdict": "TOP SCORER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/11_wc_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/11_ronaldo_crying_tunnel.mp4",
+      "title": "World Cup 2022",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 1G 0A",
+        "earningLabel": "Finish",
+        "earning": "QF Exit (Benched)",
+        "verdictLabel": "Verdict",
+        "verdict": "HEARTBREAK",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/12_euro_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/12_ronaldo_crying_pitch_euro.mp4",
+      "title": "UEFA Euro 2024",
+      "durationSec": 4.0,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 0G 1A",
+        "earningLabel": "Finish",
+        "earning": "Quarter-Finals",
+        "verdictLabel": "Verdict",
+        "verdict": "0 GOALS FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/13_nations_league_2025.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "Nations League 2025",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "9M • 8G 1A",
+        "earningLabel": "Finish",
+        "earning": "🏆 CHAMPIONS",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Cristiano Ronaldo/14_wc_2026.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "World Cup 2026",
+      "durationSec": 4.0,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 3G 0A",
+        "earningLabel": "Milestone",
+        "earning": "6th WC • R16",
+        "verdictLabel": "Verdict",
+        "verdict": "LEGENDARY RECORD",
+        "verdictTone": "average"
+      }
+    }
+  ]
+}

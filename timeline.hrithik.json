@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Hrithik Roshan/hit/kaho_naa_pyaar_hai_2000.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/01_05_89331227.mp4",
+      "title": "Kaho Naa... Pyaar Hai (2000)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹80 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/yaadein_2001.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/02_hr_req_1.mp4",
+      "title": "Yaadein (2001)",
+      "durationSec": 3.75,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹28 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/k3g_2001.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/03_18_62574242.mp4",
+      "title": "Kabhi Khushi Kabhie Gham (2001)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹136 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/aap_mujhe_2002.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/04_hr_req_2.mp4",
+      "title": "Aap Mujhe Achche Lagne Lage (2002)",
+      "durationSec": 3.75,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹19 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/main_prem_ki_diwani_hoon_2003.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/05_12_emotional_sad.mp4",
+      "title": "Main Prem Ki Diwani Hoon (2003)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹24 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹39 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/koi_mil_gaya_2003.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/06_21_70707567.mp4",
+      "title": "Koi... Mil Gaya (2003)",
+      "durationSec": 3.05,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹84 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/krrish_2006.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/07_22_129930021.mp4",
+      "title": "Krrish (2006)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹126 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/dhoom_2_2006.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/08_01_47423784.mp4",
+      "title": "Dhoom 2 (2006)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹152 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/jodhaa_akbar_2008.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/09_11_95861975.mp4",
+      "title": "Jodhaa Akbar (2008)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹108 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/kites_2010.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/10_13_47429161.mp4",
+      "title": "Kites (2010)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹85 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/guzaarish_2010.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/11_13_hr_emotional.mp4",
+      "title": "Guzaarish (2010)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹50 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/znmd_2011.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/12_09_kapil_2016.mp4",
+      "title": "Zindagi Na Milegi Dobara (2011)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹55 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹153 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/agneepath_2012.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/13_20_11197329.mp4",
+      "title": "Agneepath (2012)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹71 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹193 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/krrish_3_2013.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/14_10_kapil_krrish.mp4",
+      "title": "Krrish 3 (2013)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹95 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹290 Cr+",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/bang_bang_2014.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/15_04_21805405.mp4",
+      "title": "Bang Bang! (2014)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹140 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹332 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/mohenjo_daro_2016.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/16_ex_hr_emo_1.mp4",
+      "title": "Mohenjo Daro (2016)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹115 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹108 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/kaabil_2017.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/17_01_kaabil_dialog.mp4",
+      "title": "Kaabil (2017)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹177 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/super_30_2019.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/18_03_kaabil_succ.mp4",
+      "title": "Super 30 (2019)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹208 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/war_2019.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/19_04_war_success.mp4",
+      "title": "War (2019)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹475 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/flop/vikram_vedha_2022.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/20_ex_hr_emo_2.mp4",
+      "title": "Vikram Vedha (2022)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹140 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹135 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hrithik Roshan/hit/fighter_2024.jpg",
+      "meme": "memes/Hrithik Roshan/dialogue_final/21_17_9030364.mp4",
+      "title": "Fighter (2024)",
+      "durationSec": 4.2,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹250 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹355 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / SEMI-HIT",
+        "verdictTone": "average"
+      }
+    }
+  ]
+}

@@ -1,316 +1,252 @@
 {
   "fps": 30,
-  "width": 1920,
-  "height": 1080,
+  "width": 1080,
+  "height": 1920,
   "defaultImageDurationSec": 5,
-  "defaultMinDurationSec": 4,
+  "defaultMinDurationSec": 2,
   "defaultMaxDurationSec": 6,
   "fadeFrames": 6,
   "showProgressBar": true,
   "showCounterBadge": true,
   "segments": [
     {
-      "poster": "posters/Salman Khan/hit/ready_2011.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
-      "title": "Ready (2011)",
-      "durationSec": 4,
-      "accentColor": "#22c55e",
+      "poster": "posters/Taylor Swift/01_love_story_2008.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "Love Story (2008)",
+      "durationSec": 3.6,
+      "accentColor": "#9333ea",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹40 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹185 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#4 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.53B",
         "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
+        "verdict": "2.5B+ CLASSIC",
         "verdictTone": "blockbuster"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/bodyguard_2011.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-got-tensioed.mp4",
-      "title": "Bodyguard (2011)",
-      "durationSec": 5.5,
-      "accentColor": "#22c55e",
+      "poster": "posters/Taylor Swift/02_you_belong_with_me_2009.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "You Belong With Me (2009)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹60 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹230 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.12B",
         "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
+        "verdict": "2.1B+ SMASH",
         "verdictTone": "blockbuster"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/ek_tha_tiger_2012.jpg",
-      "meme": "memes/Salman Khan/mp4/swagat-to-karo-hamara-salman-khan.mp4",
-      "title": "Ek Tha Tiger (2012)",
-      "durationSec": 6,
-      "accentColor": "#22c55e",
+      "poster": "posters/Taylor Swift/03_story_of_us_2011.jpg",
+      "meme": "memes/Hollywood/06_travolta_pulp_fiction.mp4",
+      "title": "The Story of Us (2011)",
+      "durationSec": 3.2,
+      "accentColor": "#ef4444",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹75 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹320 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#41 Peak",
+        "earningLabel": "Spotify",
+        "earning": "330M",
         "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
-        "verdictTone": "blockbuster"
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/dabangg_2_2012.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
-      "title": "Dabangg 2 (2012)",
-      "durationSec": 4,
+      "poster": "posters/Taylor Swift/04_we_are_never_ever_2012.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "We Are Never Ever... (2012)",
+      "durationSec": 3.6,
       "accentColor": "#22c55e",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹55 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹265 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "848M",
         "verdictLabel": "Verdict",
-        "verdict": "SUPER HIT",
+        "verdict": "#1 BREAKTHROUGH",
         "verdictTone": "hit"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/jai_ho_2014.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-funny-laughing.mp4",
-      "title": "Jai Ho (2014)",
-      "durationSec": 4.4,
+      "poster": "posters/Taylor Swift/05_shake_it_off_2014.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "Shake It Off (2014)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.06B",
+        "verdictLabel": "Verdict",
+        "verdict": "2B+ BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/06_blank_space_2014.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Blank Space (2014)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.70B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.7B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/07_bad_blood_2015.jpg",
+      "meme": "memes/Hollywood/09_rdj_scream.mp4",
+      "title": "Bad Blood (2015)",
+      "durationSec": 3.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "802M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/08_new_romantics_2016.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "New Romantics (2016)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#46 Peak",
+        "earningLabel": "Spotify",
+        "earning": "586M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/09_lwymmd_2017.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "Look What You Made Me Do (2017)",
+      "durationSec": 3.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.49B",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 COMEBACK HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/10_end_game_2017.jpg",
+      "meme": "memes/Hollywood/12_ryan_gosling.mp4",
+      "title": "End Game (2017)",
+      "durationSec": 3.4,
       "accentColor": "#f59e0b",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹70 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹186 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#18 Peak",
+        "earningLabel": "Spotify",
+        "earning": "655M",
         "verdictLabel": "Verdict",
-        "verdict": "AVERAGE / SEMI-HIT",
+        "verdict": "UNDERPERFORMED",
         "verdictTone": "average"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/kick_2014.jpg",
-      "meme": "memes/Salman Khan/mp4/botal-ka-nasha-salman-khan.mp4",
-      "title": "Kick (2014)",
-      "durationSec": 5.5,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹100 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹378 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
-        "verdictTone": "blockbuster"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/bajrangi_bhaijaan_2015.jpg",
-      "meme": "memes/Salman Khan/mp4/swagat-to-karo-hamara-salman-khan.mp4",
-      "title": "Bajrangi Bhaijaan (2015)",
-      "durationSec": 6,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹90 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹922 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "ALL-TIME BLOCKBUSTER",
-        "verdictTone": "blockbuster"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/prem_ratan_dhan_payo_2015.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
-      "title": "Prem Ratan Dhan Payo (2015)",
-      "durationSec": 4,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹90 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹406 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "SUPER HIT",
-        "verdictTone": "hit"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/sultan_2016.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
-      "title": "Sultan (2016)",
-      "durationSec": 4,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹80 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹628 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
-        "verdictTone": "blockbuster"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/flop/tubelight_2017.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-in-jail.mp4",
-      "title": "Tubelight (2017)",
-      "durationSec": 5.5,
-      "accentColor": "#ef4444",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹120 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹211 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "BELOW AVG / FLOP",
-        "verdictTone": "flop"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/tiger_zinda_hai_2017.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-too-much-fun.mp4",
-      "title": "Tiger Zinda Hai (2017)",
-      "durationSec": 4,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹150 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹565 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "BLOCKBUSTER",
-        "verdictTone": "blockbuster"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/race_3_2018.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-funny-laughing.mp4",
-      "title": "Race 3 (2018)",
-      "durationSec": 4.4,
+      "poster": "posters/Taylor Swift/11_me_2019.jpg",
+      "meme": "memes/Hollywood/02_rdj_jimmy.mp4",
+      "title": "ME! (2019)",
+      "durationSec": 3.4,
       "accentColor": "#f59e0b",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹170 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹303 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.01B",
         "verdictLabel": "Verdict",
-        "verdict": "AVERAGE",
+        "verdict": "MIXED / #2 HIT",
         "verdictTone": "average"
       }
     },
     {
-      "poster": "posters/Salman Khan/hit/bharat_2019.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-fantastic-you-looking-so-good.mp4",
-      "title": "Bharat (2019)",
-      "durationSec": 4,
+      "poster": "posters/Taylor Swift/12_cruel_summer_2019.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "Cruel Summer (2019)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "3.55B",
+        "verdictLabel": "Verdict",
+        "verdict": "3.5B+ ALL-TIME HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Taylor Swift/13_willow_2020.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "willow (2020)",
+      "durationSec": 3.6,
       "accentColor": "#22c55e",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹130 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹325 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.14B",
         "verdictLabel": "Verdict",
-        "verdict": "SEMI-HIT",
+        "verdict": "#1 HIT",
         "verdictTone": "hit"
       }
     },
     {
-      "poster": "posters/Salman Khan/flop/dabangg_3_2019.jpg",
-      "meme": "memes/Salman Khan/mp4/mazak-udaoge-salman-khan.mp4",
-      "title": "Dabangg 3 (2019)",
-      "durationSec": 5.5,
-      "accentColor": "#ef4444",
+      "poster": "posters/Taylor Swift/14_anti_hero_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "Anti-Hero (2022)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹178 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹217.85 Cr",
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.08B",
         "verdictLabel": "Verdict",
-        "verdict": "FLOP",
-        "verdictTone": "flop"
+        "verdict": "2B+ #1 SMASH",
+        "verdictTone": "blockbuster"
       }
     },
     {
-      "poster": "posters/Salman Khan/flop/radhe_2021.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-laughing.mp4",
-      "title": "Radhe (2021)",
-      "durationSec": 5.5,
-      "accentColor": "#ef4444",
+      "poster": "posters/Taylor Swift/15_fortnight_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "Fortnight (2024)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
       "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹90 Cr",
-        "earningLabel": "Box Office",
-        "earning": "₹18 Cr (OTT)",
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.28B",
         "verdictLabel": "Verdict",
-        "verdict": "FLOP / OTT",
-        "verdictTone": "flop"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/flop/antim_the_final_truth_2021.jpg",
-      "meme": "memes/Salman Khan/mp4/main-aa-jau-kya-salman-khan.mp4",
-      "title": "Antim (2021)",
-      "durationSec": 4,
-      "accentColor": "#ef4444",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹45 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹59 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "FLOP",
-        "verdictTone": "flop"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/flop/kisi_ka_bhai_kisi_ki_jaan_2023.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-laughing.mp4",
-      "title": "Kisi Ka Bhai Kisi Ki Jaan (2023)",
-      "durationSec": 5.5,
-      "accentColor": "#ef4444",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹140 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹182 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "FLOP",
-        "verdictTone": "flop"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/hit/tiger_3_2023.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-got-tensioed.mp4",
-      "title": "Tiger 3 (2023)",
-      "durationSec": 5.5,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹300 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹466 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "HIT",
-        "verdictTone": "hit"
-      }
-    },
-    {
-      "poster": "posters/Salman Khan/flop/sikandar_2025.jpg",
-      "meme": "memes/Salman Khan/mp4/salman-khan-in-jail.mp4",
-      "title": "Sikandar (2025)",
-      "durationSec": 5.5,
-      "accentColor": "#ef4444",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹200 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹176 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "DISASTER / FLOP",
-        "verdictTone": "flop"
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
       }
     }
   ]

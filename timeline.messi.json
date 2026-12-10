@@ -1,0 +1,237 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Lionel Messi/01_wc_2006.jpg",
+      "meme": "memes/Lionel Messi/01_wc_2006.mp4",
+      "title": "World Cup 2006",
+      "durationSec": 2.37,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "3M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Quarter-Finals",
+        "verdictLabel": "Verdict",
+        "verdict": "YOUNG DEBUT",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/02_copa_2007.jpg",
+      "meme": "memes/Lionel Messi/02_copa_2007.mp4",
+      "title": "Copa America 2007",
+      "durationSec": 4.03,
+      "accentColor": "#10b981",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "6M • 2G 1A",
+        "earningLabel": "Finish",
+        "earning": "Runners-Up",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT STAR",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/03_wc_2010.jpg",
+      "meme": "memes/Lionel Messi/03_wc_2010.mp4",
+      "title": "World Cup 2010",
+      "durationSec": 3.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 0G 1A",
+        "earningLabel": "Finish",
+        "earning": "Quarter-Finals",
+        "verdictLabel": "Verdict",
+        "verdict": "GOAL DROUGHT",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/04_copa_2011.jpg",
+      "meme": "memes/Lionel Messi/04_copa_2011.mp4",
+      "title": "Copa America 2011",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "4M • 0G 3A",
+        "earningLabel": "Finish",
+        "earning": "Quarter-Finals",
+        "verdictLabel": "Verdict",
+        "verdict": "HOME EXIT",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/05_wc_2014.jpg",
+      "meme": "memes/Lionel Messi/05_wc_2014.mp4",
+      "title": "World Cup 2014",
+      "durationSec": 4.43,
+      "accentColor": "#10b981",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "7M • 4G 1A",
+        "earningLabel": "Finish",
+        "earning": "Runners-Up",
+        "verdictLabel": "Verdict",
+        "verdict": "GOLDEN BALL",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/06_copa_2015.jpg",
+      "meme": "memes/Lionel Messi/06_copa_2015.mp4",
+      "title": "Copa America 2015",
+      "durationSec": 2.43,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "6M • 1G 3A",
+        "earningLabel": "Finish",
+        "earning": "Runners-Up",
+        "verdictLabel": "Verdict",
+        "verdict": "SHOOTOUT PAIN",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/07_copa_2016.jpg",
+      "meme": "memes/Lionel Messi/07_copa_2016.mp4",
+      "title": "Copa America 2016",
+      "durationSec": 4.43,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 5G 4A",
+        "earningLabel": "Finish",
+        "earning": "Runners-Up",
+        "verdictLabel": "Verdict",
+        "verdict": "PAINFUL MISS",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/08_wc_2018.jpg",
+      "meme": "memes/Lionel Messi/08_wc_2018.mp4",
+      "title": "World Cup 2018",
+      "durationSec": 4.23,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "4M • 1G 2A",
+        "earningLabel": "Finish",
+        "earning": "Round of 16",
+        "verdictLabel": "Verdict",
+        "verdict": "EARLY EXIT",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/09_copa_2019.jpg",
+      "meme": "memes/Lionel Messi/09_copa_2019.mp4",
+      "title": "Copa America 2019",
+      "durationSec": 4.43,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "6M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Third Place",
+        "verdictLabel": "Verdict",
+        "verdict": "RED CARD DRAMA",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/10_copa_2021.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "Copa America 2021",
+      "durationSec": 4.63,
+      "accentColor": "#8b5cf6",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "7M • 4G 5A",
+        "earningLabel": "Finish",
+        "earning": "Champions",
+        "verdictLabel": "Verdict",
+        "verdict": "TROPHY AT LAST",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/11_finalissima_2022.jpg",
+      "meme": "memes/Lionel Messi/11_finalissima_2022.mp4",
+      "title": "Finalissima 2022",
+      "durationSec": 4.43,
+      "accentColor": "#10b981",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "1M • 0G 2A",
+        "earningLabel": "Finish",
+        "earning": "Champions",
+        "verdictLabel": "Verdict",
+        "verdict": "WEMBLEY CLASS",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/12_wc_2022.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "World Cup 2022",
+      "durationSec": 4.43,
+      "accentColor": "#8b5cf6",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "7M • 7G 3A",
+        "earningLabel": "Finish",
+        "earning": "Champions",
+        "verdictLabel": "Verdict",
+        "verdict": "WORLD CHAMPION",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/13_copa_2024.jpg",
+      "meme": "memes/Lionel Messi/13_copa_2024.mp4",
+      "title": "Copa America 2024",
+      "durationSec": 4.1,
+      "accentColor": "#8b5cf6",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "5M • 1G 1A",
+        "earningLabel": "Finish",
+        "earning": "Champions",
+        "verdictLabel": "Verdict",
+        "verdict": "BACK TO BACK",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Lionel Messi/14_wc_2026.jpg",
+      "meme": "memes/Lionel Messi/14_wc_2026.mp4",
+      "title": "World Cup 2026",
+      "durationSec": 3.2,
+      "accentColor": "#10b981",
+      "stats": {
+        "budgetLabel": "Stats",
+        "budget": "8M • 8G 4A",
+        "earningLabel": "Finish",
+        "earning": "Runners-Up",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME RECORD",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

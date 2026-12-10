@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Dwayne Johnson/01_scorpion_king_2002.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "The Scorpion King (2002)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$60M",
+        "earningLabel": "Worldwide",
+        "earning": "$178.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/02_doom_2005.jpg",
+      "meme": "memes/Hollywood/04_gordon_ramsay_rotten.mp4",
+      "title": "Doom (2005)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$65M",
+        "earningLabel": "Worldwide",
+        "earning": "$58.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/03_tooth_fairy_2010.jpg",
+      "meme": "memes/Hollywood/02_rdj_jimmy.mp4",
+      "title": "Tooth Fairy (2010)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$48M",
+        "earningLabel": "Worldwide",
+        "earning": "$112.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/04_fast_five_2011.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Fast Five (2011)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$125M",
+        "earningLabel": "Worldwide",
+        "earning": "$626.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/05_hercules_2014.jpg",
+      "meme": "memes/Hollywood/12_ryan_gosling.mp4",
+      "title": "Hercules (2014)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$243.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/06_furious_7_2015.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "Furious 7 (2015)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$190M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.52B",
+        "verdictLabel": "Verdict",
+        "verdict": "1.5B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/07_san_andreas_2015.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "San Andreas (2015)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110M",
+        "earningLabel": "Worldwide",
+        "earning": "$474.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/08_moana_2016.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Moana (2016)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$660.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/09_baywatch_2017.jpg",
+      "meme": "memes/Hollywood/06_travolta_pulp_fiction.mp4",
+      "title": "Baywatch (2017)",
+      "durationSec": 3.2,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$69M",
+        "earningLabel": "Worldwide",
+        "earning": "$177.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "UNDERPERFORMED",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/10_jumanji_2017.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "Jumanji: Welcome to the Jungle (2017)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$90M",
+        "earningLabel": "Worldwide",
+        "earning": "$962.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME SMASH",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/11_skyscraper_2018.jpg",
+      "meme": "memes/Lionel Messi/05_wc_2014.mp4",
+      "title": "Skyscraper (2018)",
+      "durationSec": 3.6,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$125M",
+        "earningLabel": "Worldwide",
+        "earning": "$304.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/12_hobbs_and_shaw_2019.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "Hobbs & Shaw (2019)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$760.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/13_black_adam_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/06_ronaldo_crying_pitch.mp4",
+      "title": "Black Adam (2022)",
+      "durationSec": 3.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$393.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/14_red_one_2024.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "Red One (2024)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$185.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "BIGGEST FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Dwayne Johnson/15_moana_2_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "Moana 2 (2024)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.06B",
+        "verdictLabel": "Verdict",
+        "verdict": "1B+ COMEBACK",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

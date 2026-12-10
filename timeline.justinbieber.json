@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Justin Bieber/01_one_time_2009.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "One Time (2009)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#17 Peak",
+        "earningLabel": "Spotify",
+        "earning": "580M",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/02_baby_2010.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Baby (2010)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.87B",
+        "verdictLabel": "Verdict",
+        "verdict": "1.8B+ ICONIC HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/03_boyfriend_2012.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "Boyfriend (2012)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "858M",
+        "verdictLabel": "Verdict",
+        "verdict": "#2 SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/04_beauty_and_a_beat_2012.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "Beauty and a Beat (2012)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.51B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.5B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/05_where_are_u_now_2015.jpg",
+      "meme": "memes/Lionel Messi/05_wc_2014.mp4",
+      "title": "Where Are Ü Now (2015)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#8 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.38B",
+        "verdictLabel": "Verdict",
+        "verdict": "1.3B+ SMASH",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/06_what_do_you_mean_2015.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "What Do You Mean? (2015)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.28B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.2B+ #1 HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/07_sorry_2015.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "Sorry (2015)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "3.17B",
+        "verdictLabel": "Verdict",
+        "verdict": "3.1B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/08_love_yourself_2015.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "Love Yourself (2015)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "3.45B",
+        "verdictLabel": "Verdict",
+        "verdict": "3.4B+ BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/09_yummy_2020.jpg",
+      "meme": "memes/Hollywood/04_gordon_ramsay_rotten.mp4",
+      "title": "Yummy (2020)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "936M",
+        "verdictLabel": "Verdict",
+        "verdict": "MEME FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/10_intentions_2020.jpg",
+      "meme": "memes/Hollywood/02_rdj_jimmy.mp4",
+      "title": "Intentions (2020)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.50B",
+        "verdictLabel": "Verdict",
+        "verdict": "1.5B+ TOP 5 HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/11_lonely_2020.jpg",
+      "meme": "memes/Cristiano Ronaldo/06_ronaldo_crying_pitch.mp4",
+      "title": "Lonely (2020)",
+      "durationSec": 3.6,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#12 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.04B",
+        "verdictLabel": "Verdict",
+        "verdict": "UNDERPERFORMED",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/12_peaches_2021.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "Peaches (2021)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.06B",
+        "verdictLabel": "Verdict",
+        "verdict": "2B+ #1 HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/13_stay_2021.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "STAY (2021)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "4.16B",
+        "verdictLabel": "Verdict",
+        "verdict": "4.1B+ ALL-TIME HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/14_ghost_2021.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "Ghost (2021)",
+      "durationSec": 3.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.45B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.4B+ SMASH",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justin Bieber/15_honest_2022.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "Honest (2022)",
+      "durationSec": 3.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#44 Peak",
+        "earningLabel": "Spotify",
+        "earning": "157M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 3.2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Akshay Kumar/hit/hera_pheri_2000.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-kumar-funny-smiling.mp4",
+      "title": "Hera Pheri (2000)",
+      "durationSec": 4.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹8 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹21 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT (CULT CLASSIC)",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/phir_hera_pheri_2006.jpg",
+      "meme": "memes/Akshay Kumar/mp4/paisa-hi-paisa-hoga.mp4",
+      "title": "Phir Hera Pheri (2006)",
+      "durationSec": 3.25,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹18 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹69 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/welcome_2007.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_boss_suit_cut.mp4",
+      "title": "Welcome (2007)",
+      "durationSec": 3.5,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹122 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/bhool_bhulaiyaa_2007.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-god-swag-cut.mp4",
+      "title": "Bhool Bhulaiyaa (2007)",
+      "durationSec": 4.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹83 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/singh_is_kinng_2008.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-kumar-cute-smiling.mp4",
+      "title": "Singh Is Kinng (2008)",
+      "durationSec": 2.75,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹136 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/tees_maar_khan_2010.jpg",
+      "meme": "memes/Akshay Kumar/mp4/50-rupay-kaat-overacting-ke-akshay-kumar.mp4",
+      "title": "Tees Maar Khan (2010)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹100 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / SEMI-HIT",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/rowdy_rathore_2012.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-kumar-ha-malum-hai-chal-baap-ko-mat-sikha.mp4",
+      "title": "Rowdy Rathore (2012)",
+      "durationSec": 3.9,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹45 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹210 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/joker_2012.jpg",
+      "meme": "memes/Akshay Kumar/mp4/tu-ja-tu-wapas-ja-akshay-kumar.mp4",
+      "title": "Joker (2012)",
+      "durationSec": 3.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹47 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹32 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/airlift_2016.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_cool_stare.mp4",
+      "title": "Airlift (2016)",
+      "durationSec": 4.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹222 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/rustom_2016.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_de_dana.mp4",
+      "title": "Rustom (2016)",
+      "durationSec": 4.7,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹218 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/toilet_2017.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_bhagam.mp4",
+      "title": "Toilet: Ek Prem Katha (2017)",
+      "durationSec": 4.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹24 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹308 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/kesari_2019.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_glasses.mp4",
+      "title": "Kesari (2019)",
+      "durationSec": 5.0,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹80 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹207 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/good_newwz_2019.jpg",
+      "meme": "memes/Akshay Kumar/mp4/thanks-akshay-kumar.mp4",
+      "title": "Good Newwz (2019)",
+      "durationSec": 4.1,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹319 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/sooryavanshi_2021.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_street.mp4",
+      "title": "Sooryavanshi (2021)",
+      "durationSec": 4.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹160 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹295 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/bachchhan_paandey_2022.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-sad-cut.mp4",
+      "title": "Bachchhan Paandey (2022)",
+      "durationSec": 4.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹165 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹73 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/samrat_prithviraj_2022.jpg",
+      "meme": "memes/Akshay Kumar/mp4/sone-ka-lota-diya-akshay-kumar.mp4",
+      "title": "Samrat Prithviraj (2022)",
+      "durationSec": 3.25,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹175 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹91 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/selfiee_2023.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_argue_shock.mp4",
+      "title": "Selfiee (2023)",
+      "durationSec": 5.0,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹24 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/omg_2_2023.jpg",
+      "meme": "memes/Akshay Kumar/mp4/nahi-main-nahi-manta.mp4",
+      "title": "OMG 2 (2023)",
+      "durationSec": 3.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹221 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/bmcm_2024.jpg",
+      "meme": "memes/Akshay Kumar/mp4/akshay-kumar-accidentally-laughing.mp4",
+      "title": "Bade Miyan Chote Miyan (2024)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹350 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹102 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/flop/sarfira_2024.jpg",
+      "meme": "memes/Akshay Kumar/mp4/ak_angry.mp4",
+      "title": "Sarfira (2024)",
+      "durationSec": 4.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹30 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Akshay Kumar/hit/housefull_5_2025.jpg",
+      "meme": "memes/Akshay Kumar/mp4/teri-sorry-sir-akshay-kumar.mp4",
+      "title": "Housefull 5 (2025)",
+      "durationSec": 5.1,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹240 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹304 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    }
+  ]
+}

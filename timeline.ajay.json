@@ -1,0 +1,333 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 1.9,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Ajay Devgn/hit/phool_aur_kaante_1991.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/01_aj_jail_1.mp4",
+      "title": "Phool Aur Kaante (1991)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹20 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/dilwale_1994.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/02_Ajay-Devgn-Slapping.mp4",
+      "title": "Dilwale (1994)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹13 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/ishq_1997.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/03_aj_aph_boss.mp4",
+      "title": "Ishq (1997)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹46 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/hddcs_1999.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/04_02_coub_1679575.mp4",
+      "title": "Hum Dil De Chuke Sanam (1999)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹16 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹55 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/flop/raju_chacha_2000.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/05_aj_aph_arrest1.mp4",
+      "title": "Raju Chacha (2000)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹21 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER / FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/golmaal_2006.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/06_aj_jail_2.mp4",
+      "title": "Golmaal (2006)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹47 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/flop/aag_2007.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/07_aj_aph_arrest2.mp4",
+      "title": "Ram Gopal Varma Ki Aag (2007)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹12 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹2 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/golmaal_3_2010.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/08_13_coub_55785806.mp4",
+      "title": "Golmaal 3 (2010)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹162 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/singham_2011.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/09_14_coub_140151860.mp4",
+      "title": "Singham (2011)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹41 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹141 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/bol_bachchan_2012.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/10_aj_jail_3.mp4",
+      "title": "Bol Bachchan (2012)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹55 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹165 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/son_of_sardaar_2012.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/11_18_coub_165401847.mp4",
+      "title": "Son of Sardaar (2012)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹150 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/flop/himmatwala_2013.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/12_aj_aph_arrest1.mp4",
+      "title": "Himmatwala (2013)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹68 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹65 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/flop/action_jackson_2014.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/13_aj_aph_arrest2.mp4",
+      "title": "Action Jackson (2014)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹85 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹88 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/drishyam_2015.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/14_12_coub_7114515.mp4",
+      "title": "Drishyam (2015)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹110 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/golmaal_again_2017.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/15_15_coub_25769226.mp4",
+      "title": "Golmaal Again (2017)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹80 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹309 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/tanhaji_2020.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/16_aj_jail_1.mp4",
+      "title": "Tanhaji (2020)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹368 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/drishyam_2_2022.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/17_Ajay-Devgn-Slapping.mp4",
+      "title": "Drishyam 2 (2022)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹345 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/shaitaan_2024.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/18_aj_aph_boss.mp4",
+      "title": "Shaitaan (2024)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹65 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹213 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/flop/maidaan_2024.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/19_aj_aph_arrest1.mp4",
+      "title": "Maidaan (2024)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹180 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹71 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ajay Devgn/hit/raid_2_2025.jpg",
+      "meme": "memes/Ajay Devgn/dialogue_final/20_02_coub_1679575.mp4",
+      "title": "Raid 2 (2025)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹110 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹237 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

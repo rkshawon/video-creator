@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Ariana Grande/01_the_way_2013.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "The Way (2013)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#9 Peak",
+        "earningLabel": "Spotify",
+        "earning": "642M",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/02_right_there_2013.jpg",
+      "meme": "memes/Hollywood/06_travolta_pulp_fiction.mp4",
+      "title": "Right There (2013)",
+      "durationSec": 3.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#84 Peak",
+        "earningLabel": "Spotify",
+        "earning": "148M",
+        "verdictLabel": "Verdict",
+        "verdict": "EARLY FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/03_problem_2014.jpg",
+      "meme": "memes/Lionel Messi/05_wc_2014.mp4",
+      "title": "Problem (2014)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.21B",
+        "verdictLabel": "Verdict",
+        "verdict": "1.2B+ SMASH",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/04_break_free_2014.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Break Free (2014)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#4 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.37B",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/05_focus_2015.jpg",
+      "meme": "memes/Hollywood/12_ryan_gosling.mp4",
+      "title": "Focus (2015)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#7 Peak",
+        "earningLabel": "Spotify",
+        "earning": "374M",
+        "verdictLabel": "Verdict",
+        "verdict": "SCRAPPED ERA",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/06_dangerous_woman_2016.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "Dangerous Woman (2016)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#8 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.76B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/07_side_to_side_2016.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "Side to Side (2016)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#4 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.05B",
+        "verdictLabel": "Verdict",
+        "verdict": "2B+ BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/08_everyday_2017.jpg",
+      "meme": "memes/Hollywood/02_rdj_jimmy.mp4",
+      "title": "Everyday (2017)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#55 Peak",
+        "earningLabel": "Spotify",
+        "earning": "846M",
+        "verdictLabel": "Verdict",
+        "verdict": "UNDERPERFORMED",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/09_no_tears_left_to_cry_2018.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "no tears left to cry (2018)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#3 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.66B",
+        "verdictLabel": "Verdict",
+        "verdict": "GLOBAL SMASH",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/10_the_light_is_coming_2018.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "the light is coming (2018)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#89 Peak",
+        "earningLabel": "Spotify",
+        "earning": "170M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/11_thank_u_next_2018.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "thank u, next (2018)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.39B",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/12_7_rings_2019.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "7 rings (2019)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.98B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.98B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/13_positions_2020.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "positions (2020)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.83B",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/14_yes_and_2024.jpg",
+      "meme": "memes/Hollywood/09_rdj_scream.mp4",
+      "title": "yes, and? (2024)",
+      "durationSec": 3.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "816M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ariana Grande/15_we_cant_be_friends_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "we can't be friends (2024)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.22B",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

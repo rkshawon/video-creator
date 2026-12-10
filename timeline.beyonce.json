@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Beyonce/01_crazy_in_love_2003.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "Crazy in Love (2003)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.04B",
+        "verdictLabel": "Verdict",
+        "verdict": "2B+ BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/02_baby_boy_2003.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "Baby Boy (2003)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "515M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/03_check_on_it_2005.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Check on It (2005)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "155M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/04_irreplaceable_2006.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "Irreplaceable (2006)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "939M",
+        "verdictLabel": "Verdict",
+        "verdict": "10-WK #1 SMASH",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/05_single_ladies_2008.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Single Ladies (2008)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "919M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 ICONIC HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/06_halo_2008.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "Halo (2008)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.13B",
+        "verdictLabel": "Verdict",
+        "verdict": "2.1B+ MEGA HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/07_ego_2009.jpg",
+      "meme": "memes/Hollywood/02_rdj_jimmy.mp4",
+      "title": "Ego (2009)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#39 Peak",
+        "earningLabel": "YouTube",
+        "earning": "170M+",
+        "verdictLabel": "Verdict",
+        "verdict": "UNDERPERFORMED",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/08_run_the_world_2011.jpg",
+      "meme": "memes/Hollywood/12_ryan_gosling.mp4",
+      "title": "Run the World (Girls) (2011)",
+      "durationSec": 3.4,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#29 Peak",
+        "earningLabel": "Spotify",
+        "earning": "680M+",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART MISS",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/09_party_2011.jpg",
+      "meme": "memes/Hollywood/06_travolta_pulp_fiction.mp4",
+      "title": "Party (2011)",
+      "durationSec": 3.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#50 Peak",
+        "earningLabel": "Spotify",
+        "earning": "126M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/10_countdown_2011.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "Countdown (2011)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#71 Peak",
+        "earningLabel": "Spotify",
+        "earning": "226M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/11_drunk_in_love_2013.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "Drunk in Love (2013)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#2 Peak",
+        "earningLabel": "Spotify",
+        "earning": "785M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/12_formation_2016.jpg",
+      "meme": "memes/Hollywood/09_rdj_scream.mp4",
+      "title": "Formation (2016)",
+      "durationSec": 3.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#10 Peak",
+        "earningLabel": "Spotify",
+        "earning": "408M",
+        "verdictLabel": "Verdict",
+        "verdict": "TOP 10 HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/13_break_my_soul_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "BREAK MY SOUL (2022)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "535M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 COMEBACK HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/14_cuff_it_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "CUFF IT (2022)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#6 Peak",
+        "earningLabel": "Spotify",
+        "earning": "993M",
+        "verdictLabel": "Verdict",
+        "verdict": "GLOBAL SMASH",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Beyonce/15_texas_hold_em_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/13_ronaldo_siuuu_mic.mp4",
+      "title": "TEXAS HOLD 'EM (2024)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "831M",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

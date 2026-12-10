@@ -12,15 +12,25 @@ const root = process.cwd();
 const mediaDir = process.env.REMOTION_MEDIA_DIR || 'E:\\remotion-media\\input';
 const defaultOutputDir = process.env.REMOTION_OUTPUT_DIR || 'E:\\remotion-media\\output';
 const timelinePath = path.join(root, 'timeline.json');
-const outArg = process.argv[2];
+
+const args = process.argv.slice(2);
+const isShorts =
+  args.includes('--shorts') ||
+  process.env.REMOTION_SHORTS === '1' ||
+  process.env.npm_config_shorts === 'true';
+const outArg = args.find((a) => !a.startsWith('--'));
 const outputLocation = outArg
   ? path.isAbsolute(outArg)
     ? outArg
     : path.join(defaultOutputDir, outArg)
-  : path.join(defaultOutputDir, 'video.mp4');
+  : path.join(defaultOutputDir, isShorts ? 'shorts.mp4' : 'video.mp4');
 fs.mkdirSync(path.dirname(outputLocation), { recursive: true });
 
 const timeline = JSON.parse(fs.readFileSync(timelinePath, 'utf8'));
+if (isShorts) {
+  timeline.width = 1080;
+  timeline.height = 1920;
+}
 
 console.log('1/4 Ensuring Remotion browser (stored in E:\\ProgramData\\remotion-browser)...');
 await ensureBrowser();

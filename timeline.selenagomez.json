@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Selena Gomez/01_falling_down_2009.jpg",
+      "meme": "memes/Hollywood/06_travolta_pulp_fiction.mp4",
+      "title": "Falling Down (2009)",
+      "durationSec": 3.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#82 Peak",
+        "earningLabel": "Spotify",
+        "earning": "18.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "EARLY FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/02_naturally_2009.jpg",
+      "meme": "memes/Cristiano Ronaldo/02_ronaldo_cheeky_wink.mp4",
+      "title": "Naturally (2009)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#29 Peak",
+        "earningLabel": "Spotify",
+        "earning": "203M",
+        "verdictLabel": "Verdict",
+        "verdict": "BREAKOUT HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/03_love_you_like_a_love_song_2011.jpg",
+      "meme": "memes/Lionel Messi/02_copa_2007.mp4",
+      "title": "Love You Like a Love Song (2011)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#22 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.47B",
+        "verdictLabel": "Verdict",
+        "verdict": "ICONIC HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/04_come_and_get_it_2013.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Come & Get It (2013)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#6 Peak",
+        "earningLabel": "Spotify",
+        "earning": "545M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/05_heart_wants_2014.jpg",
+      "meme": "memes/Cristiano Ronaldo/06_ronaldo_crying_pitch.mp4",
+      "title": "The Heart Wants What It Wants (2014)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#6 Peak",
+        "earningLabel": "Spotify",
+        "earning": "704M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/06_good_for_you_2015.jpg",
+      "meme": "memes/Cristiano Ronaldo/10_ronaldo_drinking_wink.mp4",
+      "title": "Good for You (2015)",
+      "durationSec": 3.8,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#5 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.01B",
+        "verdictLabel": "Verdict",
+        "verdict": "1B+ TOP 5 HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/07_we_dont_talk_anymore_2016.jpg",
+      "meme": "memes/Lionel Messi/10_copa_2021.mp4",
+      "title": "We Don't Talk Anymore (2016)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#9 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.8B+",
+        "verdictLabel": "Verdict",
+        "verdict": "MEGA BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/08_it_aint_me_2017.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "It Ain't Me (2017)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#10 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.8B+",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/09_wolves_2017.jpg",
+      "meme": "memes/Cristiano Ronaldo/14_ronaldo_flex_scoring.mp4",
+      "title": "Wolves (2017)",
+      "durationSec": 3.6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#20 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.60B",
+        "verdictLabel": "Verdict",
+        "verdict": "GLOBAL SMASH",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/10_taki_taki_2018.jpg",
+      "meme": "memes/Cristiano Ronaldo/09_ronaldo_siuuu_jump.mp4",
+      "title": "Taki Taki (2018)",
+      "durationSec": 3.8,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#11 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.9B+",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/11_lose_you_to_love_me_2019.jpg",
+      "meme": "memes/Lionel Messi/12_wc_2022.mp4",
+      "title": "Lose You to Love Me (2019)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#1 Peak",
+        "earningLabel": "Spotify",
+        "earning": "1.5B+",
+        "verdictLabel": "Verdict",
+        "verdict": "#1 BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/12_feel_me_2020.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "Feel Me (2020)",
+      "durationSec": 3.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#98 Peak",
+        "earningLabel": "Spotify",
+        "earning": "196M",
+        "verdictLabel": "Verdict",
+        "verdict": "CHART FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/13_de_una_vez_2021.jpg",
+      "meme": "memes/Hollywood/04_gordon_ramsay_rotten.mp4",
+      "title": "De Una Vez (2021)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#92 Peak",
+        "earningLabel": "Spotify",
+        "earning": "111M",
+        "verdictLabel": "Verdict",
+        "verdict": "UNDERPERFORMED",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/14_calm_down_2022.jpg",
+      "meme": "memes/Cristiano Ronaldo/07_ronaldo_muchas_gracias_siuuu.mp4",
+      "title": "Calm Down (2022)",
+      "durationSec": 4.0,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#3 Peak",
+        "earningLabel": "Spotify",
+        "earning": "2.00B",
+        "verdictLabel": "Verdict",
+        "verdict": "2B+ BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Selena Gomez/15_love_on_2024.jpg",
+      "meme": "memes/Cristiano Ronaldo/04_ronaldo_dont_care_fifa.mp4",
+      "title": "Love On (2024)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Hot 100",
+        "budget": "#56 Peak",
+        "earningLabel": "Spotify",
+        "earning": "84M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

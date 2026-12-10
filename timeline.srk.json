@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 4,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Shah Rukh Khan/hit/ddlj_1995.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-playing-guitar.mp4",
+      "title": "DDLJ (1995)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹103 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/kuch_kuch_hota_hai_1998.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-laughing-clean.mp4",
+      "title": "Kuch Kuch Hota Hai (1998)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹91 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/phir_bhi_dil_hai_hindustani_2000.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/sharukh-khan-crying.mp4",
+      "title": "Phir Bhi Dil Hai Hindustani (2000)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹13 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹24 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/asoka_2001.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-throwing-notebook.mp4",
+      "title": "Asoka (2001)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹13 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹23 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/k3g_2001.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-playing-drums.mp4",
+      "title": "Kabhi Khushi Kabhie Gham (2001)",
+      "durationSec": 5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹136 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/devdas_2002.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-swag-walk.mp4",
+      "title": "Devdas (2002)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹168 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/swades_2004.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/sharukh-khan-crying.mp4",
+      "title": "Swades (2004)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹21 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹35 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP (CULT CLASSIC)",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/paheli_2005.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/bhag-arjun-tu-bhag.mp4",
+      "title": "Paheli (2005)",
+      "durationSec": 5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹16 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/chak_de_india_2007.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-king-swag-walk.mp4",
+      "title": "Chak De! India (2007)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹22 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹109 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/om_shanti_om_2007.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/picture-abhi-baaki-hai-mere-dost-shah-rukh-khan.mp4",
+      "title": "Om Shanti Om (2007)",
+      "durationSec": 4.45,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹150 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/rab_ne_bana_di_jodi_2008.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-playing-guitar.mp4",
+      "title": "Rab Ne Bana Di Jodi (2008)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹31 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹157 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/billu_2009.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/bahar-nikal-shah-rukh-khan.mp4",
+      "title": "Billu (2009)",
+      "durationSec": 3.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹46 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/my_name_is_khan_2010.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-laughing-clean.mp4",
+      "title": "My Name Is Khan (2010)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹85 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹224 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/chennai_express_2013.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-swag-walk.mp4",
+      "title": "Chennai Express (2013)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹423 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/happy_new_year_2014.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-playing-drums.mp4",
+      "title": "Happy New Year (2014)",
+      "durationSec": 5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹397 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/fan_2016.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/shahrukh-khan-throwing-notebook.mp4",
+      "title": "Fan (2016)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹105 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹185 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/jab_harry_met_sejal_2017.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/sharukh-khan-crying.mp4",
+      "title": "Jab Harry Met Sejal (2017)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹111 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/flop/zero_2018.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-saying-bhaago.mp4",
+      "title": "Zero (2018)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹200 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹190 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER / FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/pathaan_2023.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/picture-abhi-baaki-hai-mere-dost-shah-rukh-khan.mp4",
+      "title": "Pathaan (2023)",
+      "durationSec": 4.45,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹240 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,050 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/jawan_2023.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-king-swag-walk.mp4",
+      "title": "Jawan (2023)",
+      "durationSec": 6,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹300 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,160 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Shah Rukh Khan/hit/dunki_2023.jpg",
+      "meme": "memes/Shah Rukh Khan/mp4/srk-laughing-clean.mp4",
+      "title": "Dunki (2023)",
+      "durationSec": 5.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹454 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

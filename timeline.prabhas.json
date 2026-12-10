@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Prabhas/hit/eeswar_2002.jpg",
+      "meme": "memes/HindiFinal/Prabhas/01_baal-baal-bach-gaya-re-deva.mp4",
+      "title": "Eeswar (2002)",
+      "durationSec": 2.6,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹4 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/raghavendra_2003.jpg",
+      "meme": "memes/HindiFinal/Prabhas/02_50-rupay-kaat-overacting-ke-akshay-kumar.mp4",
+      "title": "Raghavendra (2003)",
+      "durationSec": 3.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/varsham_2004.jpg",
+      "meme": "memes/HindiFinal/Prabhas/03_abhi-maza-aayega-na-bhidu.mp4",
+      "title": "Varsham (2004)",
+      "durationSec": 3.62,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹22 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/chakram_2005.jpg",
+      "meme": "memes/HindiFinal/Prabhas/04_kya-bak-rahe-ho-cid-acp-pradyuman.mp4",
+      "title": "Chakram (2005)",
+      "durationSec": 4.16,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹7 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹14 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/chatrapathi_2005.jpg",
+      "meme": "memes/HindiFinal/Prabhas/05_bhai-ne-bola-karne-ka-to-karne-ka.mp4",
+      "title": "Chatrapathi (2005)",
+      "durationSec": 2.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹8 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹22 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/pournami_2006.jpg",
+      "meme": "memes/HindiFinal/Prabhas/06_nana-patekar-laughing-on-anil-kapoor.mp4",
+      "title": "Pournami (2006)",
+      "durationSec": 3.63,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹12 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹15 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/munna_2007.jpg",
+      "meme": "memes/HindiFinal/Prabhas/07_15_utha-le-re-baba.mp4",
+      "title": "Munna (2007)",
+      "durationSec": 3.72,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹13 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹20 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/bujjigadu_2008.jpg",
+      "meme": "memes/HindiFinal/Prabhas/08_shabash-beta-bahut-badhiya.mp4",
+      "title": "Bujjigadu (2008)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹12 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹25 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/billa_2009.jpg",
+      "meme": "memes/HindiFinal/Prabhas/09_akshay-kumar-ha-malum-hai-chal-baap-ko-mat-sikha.mp4",
+      "title": "Billa (2009)",
+      "durationSec": 3.87,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹26 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/darling_2010.jpg",
+      "meme": "memes/HindiFinal/Prabhas/10_kya-baat-hai-sir.mp4",
+      "title": "Darling (2010)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹30 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/mr_perfect_2011.jpg",
+      "meme": "memes/HindiFinal/Prabhas/11_jahanpanah-tussi-great-ho-meme-3-idiots.mp4",
+      "title": "Mr. Perfect (2011)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹18 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹47 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/rebel_2012.jpg",
+      "meme": "memes/HindiFinal/Prabhas/12_08_gajab-bejjati-hai-yaar.mp4",
+      "title": "Rebel (2012)",
+      "durationSec": 2.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹33 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/mirchi_2013.jpg",
+      "meme": "memes/HindiFinal/Prabhas/13_miracle-miracle.mp4",
+      "title": "Mirchi (2013)",
+      "durationSec": 2.93,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹80 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/baahubali_1_2015.jpg",
+      "meme": "memes/HindiFinal/Prabhas/14_are-behenchod-bawal.mp4",
+      "title": "Baahubali: The Beginning (2015)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹180 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹650 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/baahubali_2_2017.jpg",
+      "meme": "memes/HindiFinal/Prabhas/15_paisa-hi-paisa-hoga.mp4",
+      "title": "Baahubali 2: The Conclusion (2017)",
+      "durationSec": 3.24,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹250 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,810 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/saaho_2019.jpg",
+      "meme": "memes/HindiFinal/Prabhas/16_chiz-badiya-hai-lekin.mp4",
+      "title": "Saaho (2019)",
+      "durationSec": 4.3,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹350 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹439 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / BELOW AVG",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/radhe_shyam_2022.jpg",
+      "meme": "memes/HindiFinal/Prabhas/17_carry-minati-paisa-barbad.mp4",
+      "title": "Radhe Shyam (2022)",
+      "durationSec": 3.79,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹300 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹150 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/adipurush_2023.jpg",
+      "meme": "memes/HindiFinal/Prabhas/18_ye-sab-kya-dekhna.mp4",
+      "title": "Adipurush (2023)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹500 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹393 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/salaar_2023.jpg",
+      "meme": "memes/HindiFinal/Prabhas/19_picture-abhi-baaki-hai-mere-dost-shah-rukh-khan.mp4",
+      "title": "Salaar: Part 1 - Ceasefire (2023)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹270 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹650 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/hit/kalki_2898_ad_2024.jpg",
+      "meme": "memes/HindiFinal/Prabhas/20_7-crore-amitabh-bachchan.mp4",
+      "title": "Kalki 2898 AD (2024)",
+      "durationSec": 3.4,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹600 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,042 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Prabhas/flop/the_raja_saab_2026.jpg",
+      "meme": "memes/HindiFinal/Prabhas/21_bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "The Raja Saab (2026)",
+      "durationSec": 3.43,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹400 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹207 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import type { ResolvedSegment } from '../types';
 import { AnimatedText } from './AnimatedText';
 import { MediaPane } from './MediaPane';
@@ -30,6 +30,8 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
   showCounterBadge,
 }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const isVertical = height > width;
   const { durationInFrames } = segment;
   const accentColor = segment.accentColor ?? '#facc15';
   const hasStats = Boolean(segment.stats);
@@ -51,19 +53,42 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
     extrapolateRight: 'clamp',
   });
 
+  const posterBoxStyle: React.CSSProperties = isVertical
+    ? { position: 'absolute', left: 0, top: 0, width: '100%', height: '50%', overflow: 'hidden' }
+    : { position: 'absolute', left: 0, top: 0, width: '50%', height: '100%', overflow: 'hidden' };
+
+  const memeBoxStyle: React.CSSProperties = isVertical
+    ? { position: 'absolute', left: 0, bottom: 0, width: '100%', height: '50%', overflow: 'hidden' }
+    : { position: 'absolute', right: 0, top: 0, width: '50%', height: '100%', overflow: 'hidden' };
+
+  const dividerStyle: React.CSSProperties = isVertical
+    ? {
+        position: 'absolute',
+        left: 0,
+        right: 0,
+        top: '50%',
+        height: 4,
+        transform: 'translateY(-50%)',
+        background: `linear-gradient(to right, transparent, ${accentColor}, transparent)`,
+        opacity: 0.8,
+        zIndex: 10,
+      }
+    : {
+        position: 'absolute',
+        left: '50%',
+        top: 0,
+        bottom: 0,
+        width: 4,
+        transform: 'translateX(-50%)',
+        background: `linear-gradient(to bottom, transparent, ${accentColor}, transparent)`,
+        opacity: 0.75,
+        zIndex: 10,
+      };
+
   return (
     <AbsoluteFill style={{ backgroundColor: '#09090b', opacity: fadeOpacity }}>
-      {/* Left 50%: Fixed Poster Image (+ optional financial stats card) */}
-      <div
-        style={{
-          position: 'absolute',
-          left: 0,
-          top: 0,
-          width: '50%',
-          height: '100%',
-          overflow: 'hidden',
-        }}
-      >
+      {/* Poster Pane: Left 50% (landscape) or Top 50% (vertical Shorts) */}
+      <div style={posterBoxStyle}>
         {hasStats && segment.stats ? (
           <AbsoluteFill style={{ backgroundColor: '#09090b' }}>
             <Img
@@ -88,7 +113,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                padding: '36px 40px 144px',
+                padding: isVertical ? '28px 28px 18px' : '36px 40px 144px',
                 boxSizing: 'border-box',
               }}
             >
@@ -100,12 +125,14 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  paddingBottom: 22,
+                  paddingBottom: isVertical ? 12 : 22,
                 }}
               >
                 <Img
                   src={resolvePosterSrc(segment.poster)}
                   style={{
+                    height: '100%',
+                    width: 'auto',
                     maxWidth: '100%',
                     maxHeight: '100%',
                     objectFit: 'contain',
@@ -120,6 +147,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
                 title={segment.title}
                 stats={segment.stats}
                 accentColor={accentColor}
+                compact={isVertical}
               />
             </div>
           </AbsoluteFill>
@@ -133,16 +161,8 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
         )}
       </div>
 
-      {/* Right 50%: Meme (Video or Image) */}
-      <div
-        style={{
-          position: 'absolute',
-          right: 0,
-          top: 0,
-          width: '50%',
-          height: '100%',
-        }}
-      >
+      {/* Meme Pane: Right 50% (landscape) or Bottom 50% (vertical Shorts) */}
+      <div style={memeBoxStyle}>
         <MediaPane
           src={segment.meme}
           mediaType={segment.resolvedMemeType}
@@ -155,27 +175,15 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
       </div>
 
       {/* Center 50/50 Divider */}
-      <div
-        style={{
-          position: 'absolute',
-          left: '50%',
-          top: 0,
-          bottom: 0,
-          width: 4,
-          transform: 'translateX(-50%)',
-          background: `linear-gradient(to bottom, transparent, ${accentColor}, transparent)`,
-          opacity: 0.75,
-          zIndex: 10,
-        }}
-      />
+      <div style={dividerStyle} />
 
       {/* Segment Counter Badge */}
       {showCounterBadge && total > 1 && (
         <div
           style={{
             position: 'absolute',
-            top: 24,
-            left: 24,
+            top: isVertical ? 28 : 24,
+            left: isVertical ? 28 : 24,
             zIndex: 20,
             backgroundColor: 'rgba(9, 9, 11, 0.75)',
             border: `1.5px solid ${accentColor}`,
@@ -191,7 +199,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
         </div>
       )}
 
-      {/* Animated Text Overlay (skip duplicate title badge if PosterDetailsCard already displays it) */}
+      {/* Animated Text Overlay */}
       <AnimatedText
         title={hasStats ? undefined : segment.title}
         caption={segment.caption}

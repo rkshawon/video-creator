@@ -6,6 +6,7 @@
   "scripts": {
     "studio": "npx remotion studio",
     "build": "node scripts/render.mjs",
+    "build:shorts": "node scripts/render.mjs --shorts",
     "prepare-timeline": "node scripts/prepare-timeline.mjs",
     "render:cli": "npx remotion render src/index.ts SplitMemeCompilation E:\\remotion-media\\output\\video.mp4"
   },

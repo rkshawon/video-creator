@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Thalapathy Vijay/hit/poove_unakkaga_1996.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/01_kuch-baat-thi-usme.mp4",
+      "title": "Poove Unakkaga (1996)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹15 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/kushi_2000.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/02_abhi-maza-aayega-na-bhidu.mp4",
+      "title": "Kushi (2000)",
+      "durationSec": 3.62,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹28 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/ghilli_2004.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/03_aag-laga-di-aag-laga-di-meme-download-anu-malik.mp4",
+      "title": "Ghilli (2004)",
+      "durationSec": 2.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹8 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹50 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/aadhi_2006.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/04_chup-kar-be-kutte-meme-download-rajpal-yadav.mp4",
+      "title": "Aadhi (2006)",
+      "durationSec": 3.47,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹12 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/pokkiri_2007.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/05_akshay-kumar-ha-malum-hai-chal-baap-ko-mat-sikha.mp4",
+      "title": "Pokkiri (2007)",
+      "durationSec": 3.87,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹12 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹75 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/kuruvi_2008.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/06_mujhe-chakkar-aa-raha-hai.mp4",
+      "title": "Kuruvi (2008)",
+      "durationSec": 3.22,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹18 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹30 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/villu_2009.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/07_bhenchod-gajab-topibaaz-aadmi-ho.mp4",
+      "title": "Villu (2009)",
+      "durationSec": 2.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹35 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/sura_2010.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/08_oh-bhai-maaro-mujhe-maaro.mp4",
+      "title": "Sura (2010)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹11 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/nanban_2012.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/09_jahanpanah-tussi-great-ho-meme-3-idiots.mp4",
+      "title": "Nanban (2012)",
+      "durationSec": 4.3,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹55 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹150 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/thuppakki_2012.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/10_bhai-ne-bola-karne-ka-to-karne-ka.mp4",
+      "title": "Thuppakki (2012)",
+      "durationSec": 2.6,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹70 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹125 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/thalaivaa_2013.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/11_19_idhar-zeher-khane-ka-paisa-nahi-hai.mp4",
+      "title": "Thalaivaa (2013)",
+      "durationSec": 2.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹68 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / BELOW AVG",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/kaththi_2014.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/12_shabash-beta-bahut-badhiya.mp4",
+      "title": "Kaththi (2014)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹70 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹130 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/puli_2015.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/13_bhaisaab-kuch-jyada-nahi-ho-gaya.mp4",
+      "title": "Puli (2015)",
+      "durationSec": 3.38,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹82 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/theri_2016.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/14_miracle-miracle.mp4",
+      "title": "Theri (2016)",
+      "durationSec": 2.93,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹155 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/mersal_2017.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/15_01_wah-kya-scene-hai.mp4",
+      "title": "Mersal (2017)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹253 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/bigil_2019.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/16_wo-aa-gaya-kya-zakir-khan.mp4",
+      "title": "Bigil (2019)",
+      "durationSec": 4.2,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹180 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹296 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/master_2021.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/17_paisa-hi-paisa-hoga.mp4",
+      "title": "Master (2021)",
+      "durationSec": 3.24,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹135 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹240 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/beast_2022.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/18_chiz-badiya-hai-lekin.mp4",
+      "title": "Beast (2022)",
+      "durationSec": 4.3,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹220 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / BELOW AVG",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/leo_2023.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/19_7-crore-amitabh-bachchan.mp4",
+      "title": "Leo (2023)",
+      "durationSec": 3.4,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹275 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹606 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/hit/goat_2024.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/20_04_kya-baat-kar-raha-hai.mp4",
+      "title": "The GOAT (2024)",
+      "durationSec": 4.2,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹380 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹458 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE / SEMI-HIT",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Thalapathy Vijay/flop/jana_nayagan_2026.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/21_are-baba-tu-panauti-mat-mar-re.mp4",
+      "title": "Jana Nayagan (2026)",
+      "durationSec": 3.13,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹330 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹320 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP / UNDERPERFORMER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}
