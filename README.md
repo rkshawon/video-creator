@@ -26,6 +26,12 @@ You can override the media/output folders anytime with `REMOTION_MEDIA_DIR` and 
    npm run build
    npm run build -- my-compilation.mp4
    ```
+4. **Upload a Short to YouTube and schedule it** (job files live in `uploads/`, see `uploads/avengers.json`):
+   ```powershell
+   npm run yt:upload -- uploads/avengers.json --check
+   npm run yt:upload -- uploads/avengers.json
+   ```
+   `--check` only validates the job file (title/description/tag limits, hashtag count, date and time format, video exists) and opens no browser. Without it, the script opens Chrome on the signed-in profile `E:\ProgramData\yt-studio-profile`, fills in the title, description, tags, "not made for kids", category and "altered content: No", waits for Studio's copyright check and schedules the Short as public at the job's `date`/`time` (Studio's time zone). It reads every field back before the final click and stops, leaving a private draft, on any mismatch or copyright claim. Screenshots of each step go to `E:\remotion-media\output\upload-shots`. Playwright is taken from `E:\cartoon-roast-studio` if this project doesn't have it. Shorts go out every 8 hours (6:00 AM, 2:00 PM, 10:00 PM).
 
 ## `timeline.json` Schema (For Your AI)
 ```json

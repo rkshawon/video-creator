@@ -1,0 +1,141 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Justice League/01_man_of_steel_2013.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Man of Steel (2013)",
+      "durationSec": 2.65,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$225M",
+        "earningLabel": "Worldwide",
+        "earning": "$670.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Justice League/02_batman_v_superman_2016.jpg",
+      "meme": "memes/BoxOfficeMix/jhukega-nahi-sala.mp4",
+      "title": "Batman v Superman: Dawn of Justice (2016)",
+      "durationSec": 4.45,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–325M",
+        "earningLabel": "Worldwide",
+        "earning": "$874.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justice League/03_wonder_woman_2017.jpg",
+      "meme": "memes/BoxOfficeMix/wait-a-minute-wait-a-minute.mp4",
+      "title": "Wonder Woman (2017)",
+      "durationSec": 4.52,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$149M",
+        "earningLabel": "Worldwide",
+        "earning": "$824.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Justice League/04_justice_league_2017.jpg",
+      "meme": "memes/BoxOfficeMix/conan-laughing.mp4",
+      "title": "Justice League (2017)",
+      "durationSec": 3.95,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$300M",
+        "earningLabel": "Worldwide",
+        "earning": "$661.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE BOMB",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Justice League/05_aquaman_2018.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Aquaman (2018)",
+      "durationSec": 2.65,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$160–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.152B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Justice League/06_wonder_woman_1984_2020.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Wonder Woman 1984 (2020)",
+      "durationSec": 2.65,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$169.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Justice League/07_the_flash_2023.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "The Flash (2023)",
+      "durationSec": 4.15,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200–220M",
+        "earningLabel": "Worldwide",
+        "earning": "$271.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Justice League/08_aquaman_lost_kingdom_2023.jpg",
+      "meme": "memes/BoxOfficeMix/this-is-fine.mp4",
+      "title": "Aquaman and the Lost Kingdom (2023)",
+      "durationSec": 4.15,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$205–215M",
+        "earningLabel": "Worldwide",
+        "earning": "$440.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

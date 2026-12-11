@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Avengers/01_iron_man_2008.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Iron Man (2008)",
+      "durationSec": 4.35,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$140M",
+        "earningLabel": "Worldwide",
+        "earning": "$585.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/02_iron_man_2_2010.jpg",
+      "meme": "memes/BoxOfficeMix/akshay-ha-malum-hai.mp4",
+      "title": "Iron Man 2 (2010)",
+      "durationSec": 3.85,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$623.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/03_thor_2011.jpg",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
+      "title": "Thor (2011)",
+      "durationSec": 3.75,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$449.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/04_captain_america_first_avenger_2011.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "Captain America: The First Avenger (2011)",
+      "durationSec": 4.75,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$140M",
+        "earningLabel": "Worldwide",
+        "earning": "$370.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Avengers/05_the_avengers_2012.jpg",
+      "meme": "memes/BoxOfficeMix/abhi-maza-aayega-na-bhidu.mp4",
+      "title": "The Avengers (2012)",
+      "durationSec": 3.65,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$220M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.521B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/06_iron_man_3_2013.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Iron Man 3 (2013)",
+      "durationSec": 3.25,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.216B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/07_thor_dark_world_2013.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Thor: The Dark World (2013)",
+      "durationSec": 3.45,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150–170M",
+        "earningLabel": "Worldwide",
+        "earning": "$644.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/08_captain_america_winter_soldier_2014.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Captain America: The Winter Soldier (2014)",
+      "durationSec": 4.45,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170–177M",
+        "earningLabel": "Worldwide",
+        "earning": "$714.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/09_avengers_age_of_ultron_2015.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "Avengers: Age of Ultron (2015)",
+      "durationSec": 4.22,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–444M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.405B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/10_captain_america_civil_war_2016.jpg",
+      "meme": "memes/BoxOfficeMix/ah-cheeky-boy.mp4",
+      "title": "Captain America: Civil War (2016)",
+      "durationSec": 3.72,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.155B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/11_thor_ragnarok_2017.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Thor: Ragnarok (2017)",
+      "durationSec": 2.62,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$180M",
+        "earningLabel": "Worldwide",
+        "earning": "$855.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/12_avengers_infinity_war_2018.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Avengers: Infinity War (2018)",
+      "durationSec": 4.58,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$325–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.052B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/13_avengers_endgame_2019.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Avengers: Endgame (2019)",
+      "durationSec": 4.15,
+      "accentColor": "#9333ea",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$356–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.943B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers/14_thor_love_and_thunder_2022.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Thor: Love and Thunder (2022)",
+      "durationSec": 4.42,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$760.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Avengers/15_captain_america_brave_new_world_2025.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Captain America: Brave New World (2025)",
+      "durationSec": 2.99,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$180M",
+        "earningLabel": "Worldwide",
+        "earning": "$415.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}
