@@ -11,7 +11,8 @@ process.env.TMP = tempDir;
 const root = process.cwd();
 const mediaDir = process.env.REMOTION_MEDIA_DIR || 'E:\\remotion-media\\input';
 const defaultOutputDir = process.env.REMOTION_OUTPUT_DIR || 'E:\\remotion-media\\output';
-const timelinePath = path.join(root, 'timeline.json');
+const timelineArg = process.argv.slice(2).find((a) => a.startsWith('--timeline='));
+const timelinePath = path.join(root, timelineArg ? timelineArg.slice(11) : 'timeline.json');
 
 const args = process.argv.slice(2);
 const isShorts =

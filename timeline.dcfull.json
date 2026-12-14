@@ -1,0 +1,708 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 1,
+  "defaultMaxDurationSec": 15,
+  "fadeFrames": 5,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/DC Full/_intro.png",
+      "meme": "memes/HindiDialoguePool/abhi-maza-aayega-na-bhidu-johnny-lever.mp4",
+      "posterFit": "cover",
+      "durationSec": 4.467,
+      "accentColor": "#facc15"
+    },
+    {
+      "poster": "posters/DC Full/01_batman_1966.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Batman (1966)",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$1.38M",
+        "earningLabel": "Worldwide",
+        "earning": "$3.9M (rentals)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/02_superman_1978.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "Superman (1978)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$55M",
+        "earningLabel": "Worldwide",
+        "earning": "$300.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/03_superman_ii_1980.jpg",
+      "meme": "memes/AvengersMix/ye-hui-na-baat.mp4",
+      "title": "Superman II (1980)",
+      "durationSec": 4.9,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$54M",
+        "earningLabel": "Worldwide",
+        "earning": "$216.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/04_superman_iii_1983.jpg",
+      "meme": "memes/BoxOfficeMix/wait-a-minute-wait-a-minute.mp4",
+      "title": "Superman III (1983)",
+      "durationSec": 4.567,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$39M",
+        "earningLabel": "Worldwide",
+        "earning": "$80.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/DC Full/05_supergirl_1984.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Supergirl (1984)",
+      "durationSec": 3.533,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$35M",
+        "earningLabel": "Worldwide",
+        "earning": "$14.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/06_superman_iv_1987.jpg",
+      "meme": "memes/HindiDialoguePool/50-rupay-kaat-overacting-ke-akshay-kumar.mp4",
+      "title": "Superman IV: The Quest for Peace (1987)",
+      "durationSec": 3.497,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$17M",
+        "earningLabel": "Worldwide",
+        "earning": "$36.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/07_batman_1989.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Batman (1989)",
+      "durationSec": 3.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$48M",
+        "earningLabel": "Worldwide",
+        "earning": "$411.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/08_batman_returns_1992.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "Batman Returns (1992)",
+      "durationSec": 4.267,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$80M",
+        "earningLabel": "Worldwide",
+        "earning": "$266.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/09_batman_forever_1995.jpg",
+      "meme": "memes/SalmanLongMix/baat-to-sahi-hai.mp4",
+      "title": "Batman Forever (1995)",
+      "durationSec": 2.733,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$336.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/10_batman_and_robin_1997.jpg",
+      "meme": "memes/HindiDialoguePool/ye-sab-kya-dekhna.mp4",
+      "title": "Batman & Robin (1997)",
+      "durationSec": 5.016,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$125–160M",
+        "earningLabel": "Worldwide",
+        "earning": "$238.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/11_steel_1997.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Steel (1997)",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$16M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/12_catwoman_2004.jpg",
+      "meme": "memes/SalmanLongMix/oh-hell-no-grandpa.mp4",
+      "title": "Catwoman (2004)",
+      "durationSec": 9.65,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$82.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/13_constantine_2005.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Constantine (2005)",
+      "durationSec": 4.633,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$70–100M",
+        "earningLabel": "Worldwide",
+        "earning": "$230.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/14_batman_begins_2005.jpg",
+      "meme": "memes/HindiDialoguePool/samajh-rahe-ho.mp4",
+      "title": "Batman Begins (2005)",
+      "durationSec": 3.785,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$375.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/15_v_for_vendetta_2005.jpg",
+      "meme": "memes/AvengersMix/dhanyawad-x2.mp4",
+      "title": "V for Vendetta (2005)",
+      "durationSec": 7.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$54M",
+        "earningLabel": "Worldwide",
+        "earning": "$132.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/16_superman_returns_2006.jpg",
+      "meme": "memes/SalmanLongMix/thoda-rest-kar-lijiye.mp4",
+      "title": "Superman Returns (2006)",
+      "durationSec": 4.267,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$204M",
+        "earningLabel": "Worldwide",
+        "earning": "$391.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/17_the_dark_knight_2008.jpg",
+      "meme": "memes/SharedShows/praise_roast/05_kiya-baat-a-g-acting-ki-badshah-ho-g.mp4",
+      "title": "The Dark Knight (2008)",
+      "durationSec": 6.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$185M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.008B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/18_watchmen_2009.jpg",
+      "meme": "memes/AvengersMix/chiz-badiya-hai-lekin.mp4",
+      "title": "Watchmen (2009)",
+      "durationSec": 8.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$130M",
+        "earningLabel": "Worldwide",
+        "earning": "$185.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/19_jonah_hex_2010.jpg",
+      "meme": "memes/SalmanLongMix/i-beg-your-pardon.mp4",
+      "title": "Jonah Hex (2010)",
+      "durationSec": 5.767,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$47M",
+        "earningLabel": "Worldwide",
+        "earning": "$10.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/20_green_lantern_2011.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Green Lantern (2011)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$237.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/21_dark_knight_rises_2012.jpg",
+      "meme": "memes/SharedShows/praise_roast/01_wah-kya-scene-hai.mp4",
+      "title": "The Dark Knight Rises (2012)",
+      "durationSec": 6.037,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$230M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.085B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/22_man_of_steel_2013.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Man of Steel (2013)",
+      "durationSec": 2.7,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$225M",
+        "earningLabel": "Worldwide",
+        "earning": "$670.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/DC Full/23_batman_v_superman_2016.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ne-bola-karne-ka-to-karne-ka.mp4",
+      "title": "Batman v Superman: Dawn of Justice (2016)",
+      "durationSec": 2.392,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–325M",
+        "earningLabel": "Worldwide",
+        "earning": "$874.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/24_suicide_squad_2016.jpg",
+      "meme": "memes/HindiDialoguePool/bade-khatarnak-log-hai-meme-template-rajpal-yadav.mp4",
+      "title": "Suicide Squad (2016)",
+      "durationSec": 3.403,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$175M",
+        "earningLabel": "Worldwide",
+        "earning": "$749.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/25_wonder_woman_2017.jpg",
+      "meme": "memes/AvengersMix/aag-to-tum-lagate-ho.mp4",
+      "title": "Wonder Woman (2017)",
+      "durationSec": 8.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$149M",
+        "earningLabel": "Worldwide",
+        "earning": "$824.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/26_justice_league_2017.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Justice League (2017)",
+      "durationSec": 3.9,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$300M",
+        "earningLabel": "Worldwide",
+        "earning": "$661.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE BOMB",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/27_aquaman_2018.jpg",
+      "meme": "memes/AvengersMix/miracle-miracle-x2.mp4",
+      "title": "Aquaman (2018)",
+      "durationSec": 6.123,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$160–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.152B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/28_shazam_2019.jpg",
+      "meme": "memes/AvengersMix/kid-laughing-in-a-car.mp4",
+      "title": "Shazam! (2019)",
+      "durationSec": 6.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$80–100M",
+        "earningLabel": "Worldwide",
+        "earning": "$367.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/29_joker_2019.jpg",
+      "meme": "memes/SalmanLongMix/will-smith-thats-hot.mp4",
+      "title": "Joker (2019)",
+      "durationSec": 6.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$55–70M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.079B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/30_birds_of_prey_2020.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Birds of Prey (2020)",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$84.5M",
+        "earningLabel": "Worldwide",
+        "earning": "$205.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/31_wonder_woman_1984_2020.jpg",
+      "meme": "memes/HindiDialoguePool/are-kehna-kya-chahte-ho-meme-download-3-idiots.mp4",
+      "title": "Wonder Woman 1984 (2020)",
+      "durationSec": 2.736,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$169.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/32_the_suicide_squad_2021.jpg",
+      "meme": "memes/HindiDialoguePool/are-baba-tu-panauti-mat-mar-re.mp4",
+      "title": "The Suicide Squad (2021)",
+      "durationSec": 3.233,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$185M",
+        "earningLabel": "Worldwide",
+        "earning": "$168.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/33_the_batman_2022.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "The Batman (2022)",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$185–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$772.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/34_black_adam_2022.jpg",
+      "meme": "memes/SharedShows/praise_roast/08_gajab-bejjati-hai-yaar.mp4",
+      "title": "Black Adam (2022)",
+      "durationSec": 2.554,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$190–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$393.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/35_shazam_fury_of_gods_2023.jpg",
+      "meme": "memes/SharedShows/praise_roast/10_are-deva-ye-gadbad-hai-baba.mp4",
+      "title": "Shazam! Fury of the Gods (2023)",
+      "durationSec": 4.96,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110–125M",
+        "earningLabel": "Worldwide",
+        "earning": "$134.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/36_the_flash_2023.jpg",
+      "meme": "memes/HindiDialoguePool/oh-bhai-maaro-mujhe-maaro.mp4",
+      "title": "The Flash (2023)",
+      "durationSec": 7.338,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$271.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE BOMB",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/37_blue_beetle_2023.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "Blue Beetle (2023)",
+      "durationSec": 2.967,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$104M",
+        "earningLabel": "Worldwide",
+        "earning": "$130.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/38_aquaman_lost_kingdom_2023.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "Aquaman and the Lost Kingdom (2023)",
+      "durationSec": 6.943,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$205–215M",
+        "earningLabel": "Worldwide",
+        "earning": "$440.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/39_joker_folie_a_deux_2024.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "Joker: Folie à Deux (2024)",
+      "durationSec": 9.267,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$190–200M",
+        "earningLabel": "Worldwide",
+        "earning": "$207.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/40_superman_2025.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Superman (2025)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$225M",
+        "earningLabel": "Worldwide",
+        "earning": "$618.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/41_supergirl_2026.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Supergirl (2026)",
+      "durationSec": 2.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170M",
+        "earningLabel": "Worldwide",
+        "earning": "$126.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/42_clayface_2026.jpg",
+      "meme": "memes/AvengersMix/ye-hai-hamra-munna.mp4",
+      "title": "Clayface (2026)",
+      "durationSec": 6.143,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$136.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/_outro.png",
+      "posterFit": "cover",
+      "durationSec": 11,
+      "accentColor": "#facc15",
+      "cta": {
+        "channelName": "@entertainport",
+        "avatar": "branding/entertainport_avatar.png",
+        "heading": "THANKS FOR WATCHING!",
+        "commentPrompt": "Your favourite DC film?",
+        "sharePrompt": "with a DC fan",
+        "footer": "See you in the next video!",
+        "clickSound": "sfx/click.wav",
+        "bellSound": "sfx/bell.wav"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1316 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 1,
+  "defaultMaxDurationSec": 15,
+  "fadeFrames": 5,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Salman Khan/_intro.png",
+      "meme": "memes/BoxOfficeMix/abhi-maza-aayega-na-bhidu.mp4",
+      "posterFit": "cover",
+      "durationSec": 3.6333333333333333,
+      "accentColor": "#facc15"
+    },
+    {
+      "poster": "posters/Salman Khan/maine_pyar_kiya_1989.jpg",
+      "meme": "memes/HindiFinal/Allu Arjun/02_wo-aa-gaya-kya-zakir-khan.mp4",
+      "title": "Maine Pyar Kiya (1989)",
+      "durationSec": 4.366666666666666,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹45 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/baaghi_1990.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Baaghi (1990)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹5.5 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/sanam_bewafa_1991.jpg",
+      "meme": "memes/SalmanLongMix/tell-em-to-bring-me-my-money.mp4",
+      "title": "Sanam Bewafa (1991)",
+      "durationSec": 2.966666666666667,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Lakh",
+        "earningLabel": "Box Office",
+        "earning": "₹14.25 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/patthar_ke_phool_1991.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Patthar Ke Phool (1991)",
+      "durationSec": 4.333333333333333,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.17 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹5.80 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/kurbaan_1991.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Kurbaan (1991)",
+      "durationSec": 4.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.78 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹4.70 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/saajan_1991.jpg",
+      "meme": "memes/SalmanLongMix/will-smith-thats-hot.mp4",
+      "title": "Saajan (1991)",
+      "durationSec": 6.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹18.35 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/love_1991.jpg",
+      "meme": "memes/HindiDialoguePool/apne-saath-mat-jodiye-hamko.mp4",
+      "title": "Love (1991)",
+      "durationSec": 4.133333333333334,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.30 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹2.37 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/suryavanshi_1992.jpg",
+      "meme": "memes/HindiDialoguePool/yeh-kya-baat-karta-hai-yaar.mp4",
+      "title": "Suryavanshi (1992)",
+      "durationSec": 2.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.94 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹2 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jaagruti_1992.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Jaagruti (1992)",
+      "durationSec": 3.8333333333333335,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.80 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹2.53 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/nishchaiy_1992.jpg",
+      "meme": "memes/SalmanLongMix/thoda-rest-kar-lijiye.mp4",
+      "title": "Nishchaiy (1992)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.72 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹1 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/ek_ladka_ek_ladki_1992.jpg",
+      "meme": "memes/SalmanLongMix/ek-aur-kaam.mp4",
+      "title": "Ek Ladka Ek Ladki (1992)",
+      "durationSec": 5.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.07 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹2.40 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/chandramukhi_1993.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-laughing.mp4",
+      "title": "Chandra Mukhi (1993)",
+      "durationSec": 8.233333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.35 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹1.70 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dil_tera_aashiq_1993.jpg",
+      "meme": "memes/SalmanLongMix/ye-koi-zindagi-hai.mp4",
+      "title": "Dil Tera Aashiq (1993)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹2.50 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hum_aapke_hain_koun_1994.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Hum Aapke Hain Koun..! (1994)",
+      "durationSec": 4.566666666666666,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹128 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/chaand_kaa_tukdaa_1994.jpg",
+      "meme": "memes/SalmanLongMix/jameson-laughing.mp4",
+      "title": "Chaand Kaa Tukdaa (1994)",
+      "durationSec": 5.933333333333334,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹3.88 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/andaz_apna_apna_1994.jpg",
+      "meme": "memes/SalmanLongMix/crying-then-laughing.mp4",
+      "title": "Andaz Apna Apna (1994)",
+      "durationSec": 5.866666666666666,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.9 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹8.65 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/sangdil_sanam_1995.jpg",
+      "meme": "memes/SalmanLongMix/oh-hell-no-grandpa.mp4",
+      "title": "Sangdil Sanam (1994)",
+      "durationSec": 9.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹1.38 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/karan_arjun_1995.jpg",
+      "meme": "memes/HindiDialoguePool/bade-khatarnak-log-hai-meme-template-rajpal-yadav.mp4",
+      "title": "Karan Arjun (1995)",
+      "durationSec": 3.3333333333333335,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹36.75 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/veergati_1995.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/21_are-baba-tu-panauti-mat-mar-re.mp4",
+      "title": "Veergati (1995)",
+      "durationSec": 3.1666666666666665,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3.75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹8.60 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/yeh_majhdhaar_1996.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Majhdhaar (1996)",
+      "durationSec": 2.6333333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.50 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹49.68 Lakh",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/khamoshi_the_musical_1996.jpg",
+      "meme": "memes/SalmanLongMix/man-blinking.mp4",
+      "title": "Khamoshi: The Musical (1996)",
+      "durationSec": 3.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹14.26 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jeet_1996.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Jeet (1996)",
+      "durationSec": 3.433333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5.60 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹30.5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/judwaa_1997.jpg",
+      "meme": "memes/BoxOfficeMix/ah-cheeky-boy.mp4",
+      "title": "Judwaa (1997)",
+      "durationSec": 3.7,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6.25 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹24.28 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/auzaar_1997.jpg",
+      "meme": "memes/BoxOfficeMix/akshay-ha-malum-hai.mp4",
+      "title": "Auzaar (1997)",
+      "durationSec": 3.8333333333333335,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5.25 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹10.37 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/pyaar_kiya_to_darna_kya_1998.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Pyaar Kiya To Darna Kya (1998)",
+      "durationSec": 4.133333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹7.75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹33.36 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jab_pyaar_kisise_hota_hai_1998.jpg",
+      "meme": "memes/HindiDialoguePool/ye-hai-hamra-munna.mp4",
+      "title": "Jab Pyaar Kisise Hota Hai (1998)",
+      "durationSec": 2.966666666666667,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹6.50 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹21.95 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/bandhan_1998.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "Bandhan (1998)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5.75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹21.45 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jaanam_samjha_karo_1999.jpg",
+      "meme": "memes/HindiFinal/Allu Arjun/09_are-kehna-kya-chahte-ho-meme-download-3-idiots.mp4",
+      "title": "Jaanam Samjha Karo (1999)",
+      "durationSec": 2.6333333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹9 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹17.82 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/biwi_no_1_1999.jpg",
+      "meme": "memes/SalmanLongMix/ye-hui-na-baat.mp4",
+      "title": "Biwi No.1 (1999)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹12 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹49.81 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hum_dil_de_chuke_sanam_1999.jpg",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
+      "title": "Hum Dil De Chuke Sanam (1999)",
+      "durationSec": 3.7333333333333334,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹16 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹51.38 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hello_brother_1999.jpg",
+      "meme": "memes/SalmanLongMix/bro-what-are-you-talking-about.mp4",
+      "title": "Hello Brother (1999)",
+      "durationSec": 4.9,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹9 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹21.10 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/hum_saath_saath_hain_1999.jpg",
+      "meme": "memes/SalmanLongMix/parampara-pratishtha-anushasan.mp4",
+      "title": "Hum Saath-Saath Hain (1999)",
+      "durationSec": 4.966666666666667,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹81.71 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dulhan_hum_le_jayenge_2000.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Dulhan Hum Le Jayenge (2000)",
+      "durationSec": 4.566666666666666,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹36.47 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/chal_mere_bhai_2000.jpg",
+      "meme": "memes/HindiDialoguePool/yeh-kya-hai.mp4",
+      "title": "Chal Mere Bhai (2000)",
+      "durationSec": 2.966666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹14 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹22.28 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/har_dil_jo_pyar_karega_2000.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "Har Dil Jo Pyar Karega (2000)",
+      "durationSec": 4.733333333333333,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹13 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹32.45 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/kahin_pyaar_na_ho_jaaye_2000.jpg",
+      "meme": "memes/HindiDialoguePool/ja-puch-ke-aa-welcome.mp4",
+      "title": "Kahin Pyaar Na Ho Jaaye (2000)",
+      "durationSec": 3.2666666666666666,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹7.75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹13.40 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/chori_chori_chupke_chupke_2001.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Chori Chori Chupke Chupke (2001)",
+      "durationSec": 2.6333333333333333,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹13 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹37.5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/tumko_na_bhool_paayenge_2002.jpg",
+      "meme": "memes/SalmanLongMix/wait-a-minute-who-are-you.mp4",
+      "title": "Tumko Na Bhool Paayenge (2002)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹19.89 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/yeh_hai_jalwa_2002.jpg",
+      "meme": "memes/HindiFinal/Prabhas/02_50-rupay-kaat-overacting-ke-akshay-kumar.mp4",
+      "title": "Yeh Hai Jalwa (2002)",
+      "durationSec": 3.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹8 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹10.88 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/tere_naam_2003.jpg",
+      "meme": "memes/SalmanLongMix/what-are-you-wearing-gucci.mp4",
+      "title": "Tere Naam (2003)",
+      "durationSec": 3.2333333333333334,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹24.54 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/garv_pride_honour_2004.jpg",
+      "meme": "memes/BoxOfficeMix/wait-a-minute-wait-a-minute.mp4",
+      "title": "Garv: Pride & Honour (2004)",
+      "durationSec": 4.5,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹17 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹23.48 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/mujhse_shaadi_karogi_2004.jpg",
+      "meme": "memes/SalmanLongMix/abhi-hum-zinda-hai.mp4",
+      "title": "Mujhse Shaadi Karogi (2004)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹56 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dil_ne_jise_apna_kahaa_2004.jpg",
+      "meme": "memes/HindiDialoguePool/kon-bhonk-raha-hai-badtameez.mp4",
+      "title": "Dil Ne Jise Apna Kahaa (2004)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹13.54 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/lucky_no_time_for_love_2005.jpg",
+      "meme": "memes/BoxOfficeMix/conan-laughing.mp4",
+      "title": "Lucky: No Time for Love (2005)",
+      "durationSec": 3.933333333333333,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹14 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹27.81 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/maine_pyaar_kyun_kiya_2005.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "Maine Pyaar Kyun Kiya? (2005)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹55 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/no_entry_2005.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "No Entry (2005)",
+      "durationSec": 4.133333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹20 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹74 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/kyon_ki_2005.jpg",
+      "meme": "memes/SalmanLongMix/why-isnt-it-possible.mp4",
+      "title": "Kyon Ki (2005)",
+      "durationSec": 6.166666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹21 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹23.15 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/shaadi_karke_phas_gaya_yaar_2006.jpg",
+      "meme": "memes/SalmanLongMix/aurat-ka-chakkar-babu-bhaiya.mp4",
+      "title": "Shaadi Karke Phas Gaya Yaar (2006)",
+      "durationSec": 5.166666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹11 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹5.02 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/baabul_2006.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "Baabul (2006)",
+      "durationSec": 2.9,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹26 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹39 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jaan_e_mann_2006.jpg",
+      "meme": "memes/HindiFinal/Allu Arjun/07_acha-humko-sikha-riya-hai.mp4",
+      "title": "Jaan-E-Mann (2006)",
+      "durationSec": 2.6333333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹46.26 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/salaam_e_ishq_2007.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "Salaam-e-Ishq (2007)",
+      "durationSec": 9.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹43 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹52.24 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/partner_2007.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Partner (2007)",
+      "durationSec": 2.6333333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹28 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹100.91 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/marigold_2007.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Marigold (2007)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹19 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹2.29 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/god_tussi_great_ho_2008.jpg",
+      "meme": "memes/SalmanLongMix/hey-bhagwan-kya-zulm-hai.mp4",
+      "title": "God Tussi Great Ho (2008)",
+      "durationSec": 5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹21 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹25.61 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/heroes_2008.jpg",
+      "meme": "memes/SalmanLongMix/nana-patekar-laughing.mp4",
+      "title": "Heroes (2008)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹18 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹25.44 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/yuvvraaj_2008.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Yuvvraaj (2008)",
+      "durationSec": 4.133333333333334,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹48 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹31.22 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/wanted_2009.jpg",
+      "meme": "memes/Salman Khan/mp4/salman-khan-got-tensioed.mp4",
+      "title": "Wanted (2009)",
+      "durationSec": 6.433333333333334,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹87.44 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/main_aurr_mrs_khanna_2009.jpg",
+      "meme": "memes/HindiDialoguePool/aadi-machli-pani-me-doob-ke-mar-gayi.mp4",
+      "title": "Main Aurr Mrs Khanna (2009)",
+      "durationSec": 4.233333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹38 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹14.60 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/london_dreams_2009.jpg",
+      "meme": "memes/SalmanLongMix/i-beg-your-pardon.mp4",
+      "title": "London Dreams (2009)",
+      "durationSec": 5.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹45 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹41.31 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/veer_2010.jpg",
+      "meme": "memes/SalmanLongMix/lumbergh-disagree.mp4",
+      "title": "Veer (2010)",
+      "durationSec": 7.866666666666666,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹63 Cr (est.)",
+        "earningLabel": "Box Office",
+        "earning": "₹58.58 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dabangg_2010.jpg",
+      "meme": "memes/BoxOfficeMix/jhukega-nahi-sala.mp4",
+      "title": "Dabangg (2010)",
+      "durationSec": 4.433333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹41 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹221.14 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/ready_2011.jpg",
+      "meme": "memes/SalmanLongMix/main-aa-jau-kya.mp4",
+      "title": "Ready (2011)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹186.02 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/bodyguard_2011.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Bodyguard (2011)",
+      "durationSec": 4.433333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹252.99 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/ek_tha_tiger_2012.jpg",
+      "meme": "memes/HindiDialoguePool/abhi-maza-aayega-na-bhidu-johnny-lever.mp4",
+      "title": "Ek Tha Tiger (2012)",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹334.39 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dabangg_2_2012.jpg",
+      "meme": "memes/BoxOfficeMix/jhukega-nahi-sala.mp4",
+      "title": "Dabangg 2 (2012)",
+      "durationSec": 4.433333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹253.54 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/jai_ho_2014.jpg",
+      "meme": "memes/SalmanLongMix/baat-to-sahi-hai.mp4",
+      "title": "Jai Ho (2014)",
+      "durationSec": 2.6666666666666665,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹195.04 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/kick_2014.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Kick (2014)",
+      "durationSec": 2.6,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹140 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹402 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/bajrangi_bhaijaan_2015.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Bajrangi Bhaijaan (2015)",
+      "durationSec": 3.2333333333333334,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹918 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/prem_ratan_dhan_payo_2015.jpg",
+      "meme": "memes/SalmanLongMix/sone-ka-lota-diya.mp4",
+      "title": "Prem Ratan Dhan Payo (2015)",
+      "durationSec": 3.2666666666666666,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60–90 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹432 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/sultan_2016.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Sultan (2016)",
+      "durationSec": 3.433333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹623.33 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/tubelight_2017.jpg",
+      "meme": "memes/HindiFinal/Thalapathy Vijay/20_04_kya-baat-kar-raha-hai.mp4",
+      "title": "Tubelight (2017)",
+      "durationSec": 4.333333333333333,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹211.14 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/tiger_zinda_hai_2017.jpg",
+      "meme": "memes/SalmanLongMix/dekho-ye-zinda-hai.mp4",
+      "title": "Tiger Zinda Hai (2017)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹130 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹564.2 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/race_3_2018.jpg",
+      "meme": "memes/SalmanLongMix/ab-ye-kuch-naya-laye-hai.mp4",
+      "title": "Race 3 (2018)",
+      "durationSec": 2.5,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150–180 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹295–303 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/bharat_2019.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Bharat (2019)",
+      "durationSec": 4.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹325.58 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/dabangg_3_2019.jpg",
+      "meme": "memes/SalmanLongMix/ye-bilkul-nahi-badla.mp4",
+      "title": "Dabangg 3 (2019)",
+      "durationSec": 2.433333333333333,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹230.93 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/radhe_2021.jpg",
+      "meme": "memes/BoxOfficeMix/this-is-fine.mp4",
+      "title": "Radhe (2021)",
+      "durationSec": 4.133333333333334,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹18.33 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/antim_the_final_truth_2021.jpg",
+      "meme": "memes/HindiDialoguePool/take-32-action.mp4",
+      "title": "Antim: The Final Truth (2021)",
+      "durationSec": 5.166666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40–48 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹59.11 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/kisi_ka_bhai_kisi_ki_jaan_2023.jpg",
+      "meme": "memes/HindiFinal/Prabhas/21_bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Kisi Ka Bhai Kisi Ki Jaan (2023)",
+      "durationSec": 3.466666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹182 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/tiger_3_2023.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Tiger 3 (2023)",
+      "durationSec": 4.333333333333333,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹300 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹466.63 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/sikandar_2025.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Sikandar (2025)",
+      "durationSec": 2.966666666666667,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹200 Cr",
+        "earningLabel": "Box Office",
+        "earning": "₹176.18 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Salman Khan/_outro.png",
+      "posterFit": "cover",
+      "durationSec": 11,
+      "accentColor": "#facc15",
+      "cta": {
+        "channelName": "@entertainport",
+        "avatar": "branding/entertainport_avatar.png",
+        "heading": "THANKS FOR WATCHING!",
+        "commentPrompt": "Your favourite Salman film?",
+        "sharePrompt": "with a Bhai fan",
+        "footer": "See you in the next video!",
+        "clickSound": "sfx/click.wav",
+        "bellSound": "sfx/bell.wav"
+      }
+    }
+  ]
+}

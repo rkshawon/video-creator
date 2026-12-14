@@ -25,10 +25,11 @@ const calculateCompilationMetadata: CalculateMetadataFunction<CompilationProps> 
 
   const resolvedSegments: ResolvedSegment[] = await Promise.all(
     config.segments.map(async (seg) => {
-      const resolvedMemeType = resolveMediaType(seg.meme, seg.memeType);
+      // A CTA end screen has no meme: treat it as an image pane with no source duration.
+      const resolvedMemeType = seg.meme ? resolveMediaType(seg.meme, seg.memeType) : 'image';
       let memeDurationSec: number | null = null;
 
-      if (resolvedMemeType === 'video') {
+      if (seg.meme && resolvedMemeType === 'video') {
         try {
           const meta = await getVideoMetadata(resolveStaticOrUrl(seg.meme));
           if (Number.isFinite(meta.durationInSeconds) && meta.durationInSeconds > 0) {
@@ -85,7 +86,7 @@ const parsedConfig = TimelineConfigSchema.parse(rawTimeline);
 const defaultProps: CompilationProps = {
   config: parsedConfig,
   resolvedSegments: parsedConfig.segments.map((seg) => {
-    const resolvedMemeType = resolveMediaType(seg.meme, seg.memeType);
+    const resolvedMemeType = seg.meme ? resolveMediaType(seg.meme, seg.memeType) : 'image';
     const fallbackSec = seg.durationSec ?? parsedConfig.defaultImageDurationSec;
     return {
       ...seg,

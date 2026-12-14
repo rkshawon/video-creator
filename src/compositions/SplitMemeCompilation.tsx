@@ -11,6 +11,9 @@ function resolveAudioSrc(src: string): string {
 }
 
 export const SplitMemeCompilation: React.FC<CompilationProps> = ({ config, resolvedSegments }) => {
+  // The counter badge numbers only film segments (those with stats); intro/outro cards get no badge.
+  const filmTotal = resolvedSegments.filter((s) => s.stats).length;
+  let filmIndex = -1;
   return (
     <AbsoluteFill style={{ backgroundColor: '#09090b' }}>
       {config.backgroundMusic && (
@@ -29,8 +32,8 @@ export const SplitMemeCompilation: React.FC<CompilationProps> = ({ config, resol
           >
             <SplitSegment
               segment={segment}
-              index={index}
-              total={resolvedSegments.length}
+              index={segment.stats ? ++filmIndex : -1}
+              total={filmTotal}
               fadeFrames={config.fadeFrames}
               showProgressBar={config.showProgressBar}
               showCounterBadge={config.showCounterBadge}

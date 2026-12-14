@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import type { ResolvedSegment } from '../types';
 import { AnimatedText } from './AnimatedText';
+import { EndScreenCta } from './EndScreenCta';
 import { MediaPane } from './MediaPane';
 import { PosterDetailsCard } from './PosterDetailsCard';
 
@@ -148,6 +149,7 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
                 stats={segment.stats}
                 accentColor={accentColor}
                 compact={isVertical}
+                segmentDurationFrames={durationInFrames}
               />
             </div>
           </AbsoluteFill>
@@ -163,22 +165,31 @@ export const SplitSegment: React.FC<SplitSegmentProps> = ({
 
       {/* Meme Pane: Right 50% (landscape) or Bottom 50% (vertical Shorts) */}
       <div style={memeBoxStyle}>
-        <MediaPane
-          src={segment.meme}
-          mediaType={segment.resolvedMemeType}
-          fit={segment.memeFit ?? 'contain-blur'}
-          muted={segment.muted ?? false}
-          volume={segment.volume ?? 1}
-          segmentDurationFrames={durationInFrames}
-          sourceDurationFrames={segment.memeDurationFrames}
-        />
+        {segment.cta ? (
+          <EndScreenCta
+            cta={segment.cta}
+            accentColor={accentColor}
+            paneWidth={isVertical ? width : width / 2}
+            paneHeight={isVertical ? height / 2 : height}
+          />
+        ) : segment.meme ? (
+          <MediaPane
+            src={segment.meme}
+            mediaType={segment.resolvedMemeType}
+            fit={segment.memeFit ?? 'contain-blur'}
+            muted={segment.muted ?? false}
+            volume={segment.volume ?? 1}
+            segmentDurationFrames={durationInFrames}
+            sourceDurationFrames={segment.memeDurationFrames}
+          />
+        ) : null}
       </div>
 
       {/* Center 50/50 Divider */}
       <div style={dividerStyle} />
 
       {/* Segment Counter Badge */}
-      {showCounterBadge && total > 1 && (
+      {showCounterBadge && total > 1 && index >= 0 && (
         <div
           style={{
             position: 'absolute',

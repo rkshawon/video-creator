@@ -7,6 +7,8 @@ interface PosterDetailsCardProps {
   stats: PosterStats;
   accentColor?: string;
   compact?: boolean;
+  /** Segment length; short segments get a faster reveal so the verdict is readable. */
+  segmentDurationFrames?: number;
 }
 
 const VERDICT_COLORS: Record<VerdictTone, { bg: string; border: string; text: string }> = {
@@ -21,9 +23,15 @@ export const PosterDetailsCard: React.FC<PosterDetailsCardProps> = ({
   stats,
   accentColor = '#facc15',
   compact = false,
+  segmentDurationFrames,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  // Reveal delays (8 / 24 / 42 frames) are for segments of 5 s or more; shorter ones scale down to half.
+  const revealScale = segmentDurationFrames
+    ? Math.min(1, Math.max(0.5, segmentDurationFrames / (fps * 5)))
+    : 1;
+  const delay = (frames: number) => Math.round(frames * revealScale);
 
   const cardEnter = spring({
     frame,
@@ -32,19 +40,19 @@ export const PosterDetailsCard: React.FC<PosterDetailsCardProps> = ({
   });
 
   const budgetSpring = spring({
-    frame: Math.max(0, frame - 8),
+    frame: Math.max(0, frame - delay(8)),
     fps,
     config: { damping: 14, stiffness: 180 },
   });
 
   const earningSpring = spring({
-    frame: Math.max(0, frame - 24),
+    frame: Math.max(0, frame - delay(24)),
     fps,
     config: { damping: 14, stiffness: 180 },
   });
 
   const verdictSpring = spring({
-    frame: Math.max(0, frame - 42),
+    frame: Math.max(0, frame - delay(42)),
     fps,
     config: { damping: 10, stiffness: 200, mass: 0.7 },
   });
