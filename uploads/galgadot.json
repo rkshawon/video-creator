@@ -24,12 +24,13 @@
     "EntertainPort"
   ],
   "category": "Entertainment",
-  "date": "Dec 26, 2026",
-  "time": "10:00 AM",
+  "date": "Dec 25, 2026",
+  "time": "10:00 PM",
   "uploaded": {
     "url": "https://youtube.com/shorts/l5s6rrP6VaQ",
-    "scheduledPublic": "December 26, 2026 at 10:00 AM",
+    "scheduledPublic": "December 25, 2026 at 10:00 PM (Bangladesh time, GMT+6)",
     "copyrightCheck": "clean",
-    "on": "2026-12-20"
+    "on": "2026-12-20",
+    "rescheduledOn": "2026-12-20"
   }
 }

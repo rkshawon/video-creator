@@ -28,11 +28,12 @@
   ],
   "category": "Entertainment",
   "date": "Dec 23, 2026",
-  "time": "10:00 PM",
+  "time": "10:00 AM",
   "uploaded": {
     "url": "https://youtube.com/shorts/7UR-a-qkBuk",
-    "scheduledPublic": "December 23, 2026 at 10:00 PM",
+    "scheduledPublic": "December 23, 2026 at 10:00 AM (Bangladesh time, GMT+6)",
     "copyrightCheck": "clean",
-    "on": "2026-12-20"
+    "on": "2026-12-20",
+    "rescheduledOn": "2026-12-20"
   }
 }

@@ -23,11 +23,12 @@
   ],
   "category": "Entertainment",
   "date": "Dec 20, 2026",
-  "time": "10:00 PM",
+  "time": "10:00 AM",
   "uploaded": {
     "url": "https://youtube.com/shorts/6FGMFiQnxMA",
-    "scheduledPublic": "December 20, 2026 at 10:00 PM",
+    "scheduledPublic": "December 20, 2026 at 10:00 AM (Bangladesh time, GMT+6)",
     "copyrightCheck": "Checks complete. No issues found.",
-    "on": "2026-12-16"
+    "on": "2026-12-16",
+    "rescheduledOn": "2026-12-20"
   }
 }
