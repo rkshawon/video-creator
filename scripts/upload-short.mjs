@@ -87,6 +87,7 @@ fs.mkdirSync(shotsDir, { recursive: true });
 const ctx = await chromium.launchPersistentContext(profileDir, {
   executablePath: chromePath,
   headless: false,
+  chromiumSandbox: true, // Playwright adds --no-sandbox unless this is on
   viewport: { width: 1400, height: 950 },
   args: ['--disable-blink-features=AutomationControlled', '--mute-audio'],
 });
@@ -99,6 +100,8 @@ const shot = async (name) => {
   log('screenshot', p);
 };
 const fail = async (msg) => { await shot('abort'); throw new Error(msg); };
+// --resume: finish an existing draft instead of uploading again (the draft row is found by the job title or the file name)
+const resume = process.argv.includes('--resume');
 const dialog = 'ytcp-uploads-dialog';
 
 try {
@@ -107,6 +110,22 @@ try {
   if (page.url().includes('accounts.google.com')) await fail('not signed in to YouTube Studio');
   await shot('studio_loaded');
 
+  let draftLink = null;
+  const next = page.locator(`${dialog} #next-button`).first();
+  const titleBox = page.locator('#title-textarea #textbox').first();
+  if (resume) {
+    // Content > Shorts: open the draft whose title matches; every detail below is then set again on it
+    const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const fileTitle = path.basename(job.file, path.extname(job.file)).replace(/_/g, ' ');
+    const row = page.locator('ytcp-video-row').filter({ hasText: new RegExp(`${esc(job.title)}|${esc(fileTitle)}`, 'i') }).first();
+    await row.waitFor({ state: 'visible', timeout: 30000 });
+    await row.hover();
+    await row.getByText(/Edit draft/i).first().click({ timeout: 15000 });
+    await titleBox.waitFor({ state: 'visible', timeout: 30000 });
+    await page.waitForTimeout(4000);
+    draftLink = await page.locator(`${dialog} a[href*="youtube.com/shorts/"], ${dialog} a[href*="youtube.com/watch"], ${dialog} a[href*="youtu.be/"]`).first().getAttribute('href').catch(() => null);
+    log('resuming draft:', draftLink);
+  } else {
   // Open the upload dialog (Create > Upload videos, else the direct upload URL)
   let opened = false;
   try {
@@ -125,11 +144,11 @@ try {
   await fileInput.setInputFiles(job.file);
   log('uploading', job.file);
 
-  const titleBox = page.locator('#title-textarea #textbox').first();
   await titleBox.waitFor({ state: 'visible', timeout: 90000 });
   await page.waitForTimeout(3000);
-  const draftLink = await page.locator(`${dialog} a[href*="youtube.com/shorts/"], ${dialog} a[href*="youtu.be/"]`).first().getAttribute('href').catch(() => null);
-  log('draft created:', draftLink, '(if the run stops, finish this draft in Studio instead of uploading again)');
+  draftLink = await page.locator(`${dialog} a[href*="youtube.com/shorts/"], ${dialog} a[href*="youtube.com/watch"], ${dialog} a[href*="youtu.be/"]`).first().getAttribute('href').catch(() => null);
+  log('draft created:', draftLink, '(if the run stops, rerun with --resume to finish this draft instead of uploading again)');
+  }
 
   // Title
   await titleBox.click();
@@ -157,6 +176,16 @@ try {
   if (norm(await descBox.innerText()) !== norm(job.description)) await fail('description did not save as written');
   log('title and description OK');
 
+  // Optional custom thumbnail (for horizontal long-form videos)
+  if (job.thumbnail) {
+    if (!fs.existsSync(job.thumbnail)) await fail(`thumbnail not found: ${job.thumbnail}`);
+    const thumbInput = page.locator(`${dialog} ytcp-thumbnails-compact-editor input#file-loader, ${dialog} input[type="file"][accept*="image"]`).first();
+    await thumbInput.waitFor({ state: 'attached', timeout: 15000 });
+    await thumbInput.setInputFiles(job.thumbnail);
+    await page.waitForTimeout(2500);
+    log('thumbnail uploaded:', job.thumbnail);
+  }
+
   // Audience: not made for kids
   const notKids = page.locator('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]').first();
   await notKids.scrollIntoViewIfNeeded();
@@ -175,6 +204,12 @@ try {
 
   const tagInput = page.locator(`${dialog} input[aria-label="Tags"], ${dialog} #tags-container input`).first();
   await tagInput.scrollIntoViewIfNeeded();
+  for (let i = 0; i < 80; i++) { // a resumed draft may already hold tags: remove them first
+    const del = page.locator(`${dialog} ytcp-chip-bar ytcp-chip #delete-icon`).first();
+    if (!(await del.count())) break;
+    await del.click();
+    await page.waitForTimeout(150);
+  }
   await tagInput.click();
   await page.keyboard.type(job.tags.join(',') + ',', { delay: 8 });
   await page.waitForTimeout(1500);
@@ -196,7 +231,6 @@ try {
   await shot('details_more');
 
   // Next > Video elements > Checks
-  const next = page.locator(`${dialog} #next-button`).first();
   await next.click();
   await page.waitForTimeout(2000);
   await next.click();
@@ -248,7 +282,20 @@ try {
   if (!/Schedule/i.test(await done.innerText())) await fail('final button is not "Schedule"');
   await done.click();
 
-  await page.getByText(/^Video scheduled$/i).first().waitFor({ state: 'visible', timeout: 60000 });
+  for (let i = 0; i < 60; i++) {
+    const b = norm(await page.locator('body').innerText().catch(() => ''));
+    if (/Video scheduled|set to public on/i.test(b)) break;
+    const gotIt = page.getByRole('button', { name: /^Got it$/i }).first();
+    if (/still checking your content/i.test(b) && (await gotIt.isVisible().catch(() => false))) {
+      log('closing the "still checking your content" notice');
+      await gotIt.click();
+      await page.waitForTimeout(2500);
+      const again = page.locator(`${dialog} #done-button`).first();
+      if (await again.isVisible().catch(() => false)) { await again.click(); log('clicked Schedule again'); }
+    }
+    if (i === 59) await fail('timed out waiting for Video scheduled confirmation');
+    await page.waitForTimeout(1000);
+  }
   await page.waitForTimeout(1500);
   await shot('scheduled');
   const body = norm(await page.locator('body').innerText());

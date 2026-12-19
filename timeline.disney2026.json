@@ -1,0 +1,173 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Disney 2026/01_send_help_2026.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Send Help (2026)",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$94.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/02_psycho_killer_2026.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Psycho Killer (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$10M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/03_hoppers_2026.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Hoppers (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$390.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/04_ready_or_not_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Ready or Not 2 (2026)",
+      "durationSec": 3.233,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$14M",
+        "earningLabel": "Worldwide",
+        "earning": "$43.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/05_devil_wears_prada_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
+      "title": "Devil Wears Prada 2 (2026)",
+      "durationSec": 3.8,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$693.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/06_mandalorian_and_grogu_2026.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "Mandalorian & Grogu (2026)",
+      "durationSec": 4.8,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$165M",
+        "earningLabel": "Worldwide",
+        "earning": "$345.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/08_moana_2026.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Moana Live-Action (2026)",
+      "durationSec": 3.9,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$323.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/09_the_dog_stars_2026.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "The Dog Stars (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110M",
+        "earningLabel": "Worldwide",
+        "earning": "$39.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/10_hexed_2026.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Hexed (2026)",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$109.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE BOMB",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Disney 2026/07_toy_story_5_2026.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Toy Story 5 (2026)",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.150B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

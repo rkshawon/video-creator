@@ -1,0 +1,356 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 1,
+  "defaultMaxDurationSec": 15,
+  "fadeFrames": 5,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Allu Arjun/_intro.png",
+      "meme": "memes/BoxOfficeMix/abhi-maza-aayega-na-bhidu.mp4",
+      "posterFit": "cover",
+      "durationSec": 3.7,
+      "accentColor": "#facc15"
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/gangotri_2003.jpg",
+      "meme": "memes/HindiFinal/Allu Arjun/02_wo-aa-gaya-kya-zakir-khan.mp4",
+      "title": "Gangotri (2003)",
+      "durationSec": 4.417,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹11 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/arya_2004.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Arya (2004)",
+      "durationSec": 2.667,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹30 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/bunny_2005.jpg",
+      "meme": "memes/SalmanLongMix/ye-hui-na-baat.mp4",
+      "title": "Bunny (2005)",
+      "durationSec": 2.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹29 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/flop/happy_2006.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "Happy (2006)",
+      "durationSec": 9.267,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹20 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹16 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/desamuduru_2007.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Desamuduru (2007)",
+      "durationSec": 4.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹39 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/parugu_2008.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Parugu (2008)",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹15 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹38 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/arya_2_2009.jpg",
+      "meme": "memes/SalmanLongMix/ye-bilkul-nahi-badla.mp4",
+      "title": "Arya 2 (2009)",
+      "durationSec": 2.5,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹21 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹25 Cr+ (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/flop/varudu_2010.jpg",
+      "meme": "memes/SalmanLongMix/aurat-ka-chakkar-babu-bhaiya.mp4",
+      "title": "Varudu (2010)",
+      "durationSec": 5.233,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹15 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/vedam_2010.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "Vedam (2010)",
+      "durationSec": 4.8,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹16 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹14–25 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/flop/badrinath_2011.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Badrinath (2011)",
+      "durationSec": 2.7,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35–42 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹51 Cr+",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/julayi_2012.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Julayi (2012)",
+      "durationSec": 3.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹65 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/iddarammayilatho_2013.jpg",
+      "meme": "memes/SalmanLongMix/wait-a-minute-who-are-you.mp4",
+      "title": "Iddarammayilatho (2013)",
+      "durationSec": 4.267,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹33 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹51 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/race_gurram_2014.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Race Gurram (2014)",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹52 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹100–110 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/so_satyamurthy_2015.jpg",
+      "meme": "memes/AvengersMix/ye-hai-hamra-munna.mp4",
+      "title": "S/O Satyamurthy (2015)",
+      "durationSec": 6.143,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹40 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹90.5 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/sarrainodu_2016.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "Sarrainodu (2016)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹127.6 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/dj_2017.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "DJ: Duvvada Jagannadham (2017)",
+      "durationSec": 3.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹150 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/flop/naa_peru_surya_2018.jpg",
+      "meme": "memes/SalmanLongMix/parampara-pratishtha-anushasan.mp4",
+      "title": "Naa Peru Surya (2018)",
+      "durationSec": 5.033,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹55 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹100.5 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "BELOW AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/ala_vaikunthapurramuloo_2020.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Ala Vaikunthapurramuloo (2020)",
+      "durationSec": 2.7,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹85–120 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹262–280 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/pushpa_1_2021.jpg",
+      "meme": "memes/BoxOfficeMix/jhukega-nahi-sala.mp4",
+      "title": "Pushpa: The Rise (2021)",
+      "durationSec": 4.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹200–250 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹350–360 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/hit/pushpa_2_2024.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Pushpa 2: The Rule (2024)",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹400–500 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,622–1,800 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Allu Arjun/_outro.png",
+      "posterFit": "cover",
+      "durationSec": 11,
+      "accentColor": "#facc15",
+      "cta": {
+        "channelName": "@entertainport",
+        "avatar": "branding/entertainport_avatar.png",
+        "heading": "THANKS FOR WATCHING!",
+        "commentPrompt": "Your favourite Allu Arjun film?",
+        "sharePrompt": "with an Icon Star fan",
+        "footer": "See you in the next video!",
+        "clickSound": "sfx/click.wav",
+        "bellSound": "sfx/bell.wav"
+      }
+    }
+  ]
+}

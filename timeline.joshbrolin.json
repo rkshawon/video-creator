@@ -1,0 +1,269 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Josh Brolin/the_goonies_1985.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "The Goonies (1985)",
+      "durationSec": 3.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$19M",
+        "earningLabel": "Worldwide",
+        "earning": "$65M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/no_country_for_old_men_2007.jpg",
+      "meme": "memes/AvengersMix/amitabh-award-clap.mp4",
+      "title": "No Country for Old Men (2007)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$25M",
+        "earningLabel": "Worldwide",
+        "earning": "$171.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/w_2008.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "W. (2008)",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$25.1M",
+        "earningLabel": "Worldwide",
+        "earning": "$28.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/jonah_hex_2010.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Jonah Hex (2010)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$47M",
+        "earningLabel": "Worldwide",
+        "earning": "$11M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/gangster_squad_2013.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "Gangster Squad (2013)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$60–75M",
+        "earningLabel": "Worldwide",
+        "earning": "$105.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/labor_day_2013.jpg",
+      "meme": "memes/SalmanLongMix/thoda-rest-kar-lijiye.mp4",
+      "title": "Labor Day (2013)",
+      "durationSec": 4.167,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$18M",
+        "earningLabel": "Worldwide",
+        "earning": "$20.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/oldboy_2013.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Oldboy (2013)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$30M",
+        "earningLabel": "Worldwide",
+        "earning": "$5.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/sicario_2015.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Sicario (2015)",
+      "durationSec": 2.6,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$30M",
+        "earningLabel": "Worldwide",
+        "earning": "$85M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/everest_2015.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Everest (2015)",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$55M",
+        "earningLabel": "Worldwide",
+        "earning": "$221.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/hail_caesar_2016.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "Hail, Caesar! (2016)",
+      "durationSec": 4.3,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$22M",
+        "earningLabel": "Worldwide",
+        "earning": "$63.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/only_the_brave_2017.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Only the Brave (2017)",
+      "durationSec": 2.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$38M",
+        "earningLabel": "Worldwide",
+        "earning": "$26.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/19_avengers_infinity_war_2018.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Avengers: Infinity War (2018)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$325–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.052B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/deadpool_2_2018.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Deadpool 2 (2018)",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110M",
+        "earningLabel": "Worldwide",
+        "earning": "$786M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/sicario_2_2018.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Sicario: Day of the Soldado (2018)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$35–45M",
+        "earningLabel": "Worldwide",
+        "earning": "$75.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/22_avengers_endgame_2019.jpg",
+      "meme": "memes/SalmanLongMix/tell-em-to-bring-me-my-money.mp4",
+      "title": "Avengers: Endgame (2019)",
+      "durationSec": 2.933,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$356–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.943B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Josh Brolin/weapons_2025.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Weapons (2025)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$38M",
+        "earningLabel": "Worldwide",
+        "earning": "$270M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

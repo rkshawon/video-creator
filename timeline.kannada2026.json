@@ -1,0 +1,157 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Kannada 2026/01_toxic.jpg",
+      "meme": "memes/SharedShows/praise_roast/15_utha-le-re-baba.mp4",
+      "title": "Toxic • Yash & Kiara",
+      "durationSec": 3.818,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹500+ Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹341 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/02_premada_oorali.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Premada Oorali • Rangayana Raghu",
+      "durationSec": 3.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹154 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/03_kd_the_devil.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "KD: The Devil • Dhruva Sarja",
+      "durationSec": 6.943,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹25.6 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/04_love_mocktail_3.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Love Mocktail 3 • Darling Krishna",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹20 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/05_hayagrriva.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Hayagrriva • Dhanveer",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹7 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹2.9 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/06_karavali.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Karavali • Prajwal & Raj B.",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹7 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹10.5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/07_landlord.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "Landlord • Duniya Vijay",
+      "durationSec": 2.967,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹9 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹8.0 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/08_cult.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Cult • Zaid Khan",
+      "durationSec": 3.533,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹3.8 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kannada 2026/09_city_lights.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "City Lights • Duniya Vijay",
+      "durationSec": 2.7,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "India Net",
+        "budget": "₹8.7 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹10.3 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    }
+  ]
+}

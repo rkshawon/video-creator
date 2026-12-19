@@ -1,0 +1,317 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Scarlett Johansson/lost_in_translation_2003.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Lost in Translation (2003)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$4M",
+        "earningLabel": "Worldwide",
+        "earning": "$119M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/girl_with_a_pearl_earring_2003.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Girl with a Pearl Earring (2003)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "£10M",
+        "earningLabel": "Worldwide",
+        "earning": "$31.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/the_island_2005.jpg",
+      "meme": "memes/SalmanLongMix/ye-koi-zindagi-hai.mp4",
+      "title": "The Island (2005)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$126M",
+        "earningLabel": "Worldwide",
+        "earning": "$162.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/match_point_2005.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Match Point (2005)",
+      "durationSec": 3.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$15M",
+        "earningLabel": "Worldwide",
+        "earning": "$85.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/the_nanny_diaries_2007.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "The Nanny Diaries (2007)",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$20M",
+        "earningLabel": "Worldwide",
+        "earning": "$47.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/the_other_boleyn_girl_2008.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "The Other Boleyn Girl (2008)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$35M",
+        "earningLabel": "Worldwide",
+        "earning": "$78.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/we_bought_a_zoo_2011.jpg",
+      "meme": "memes/SalmanLongMix/nana-patekar-laughing.mp4",
+      "title": "We Bought a Zoo (2011)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$50M",
+        "earningLabel": "Worldwide",
+        "earning": "$120M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/06_the_avengers_2012.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "The Avengers (2012)",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$220–225M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.520B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/09_captain_america_winter_soldier_2014.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Captain America: The Winter Soldier (2014)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170–177M",
+        "earningLabel": "Worldwide",
+        "earning": "$714.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/lucy_2014.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Lucy (2014)",
+      "durationSec": 2.6,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$469M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/11_avengers_age_of_ultron_2015.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Avengers: Age of Ultron (2015)",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$365M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.405B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/13_captain_america_civil_war_2016.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Captain America: Civil War (2016)",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.155B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/ghost_in_the_shell_2017.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Ghost in the Shell (2017)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110M",
+        "earningLabel": "Worldwide",
+        "earning": "$169.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/rough_night_2017.jpg",
+      "meme": "memes/SalmanLongMix/thoda-rest-kar-lijiye.mp4",
+      "title": "Rough Night (2017)",
+      "durationSec": 4.167,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$20M",
+        "earningLabel": "Worldwide",
+        "earning": "$47.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/19_avengers_infinity_war_2018.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Avengers: Infinity War (2018)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$325–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.052B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/22_avengers_endgame_2019.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Avengers: Endgame (2019)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$356–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.943B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/24_black_widow_2021.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Black Widow (2021)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$289M",
+        "earningLabel": "Worldwide",
+        "earning": "$379.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/fly_me_to_the_moon_2024.jpg",
+      "meme": "memes/SalmanLongMix/hey-bhagwan-kya-zulm-hai.mp4",
+      "title": "Fly Me to the Moon (2024)",
+      "durationSec": 4.967,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$42M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Scarlett Johansson/jurassic_world_rebirth_2025.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Jurassic World Rebirth (2025)",
+      "durationSec": 3.133,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$180–254.2M",
+        "earningLabel": "Worldwide",
+        "earning": "$872.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Odia 2026/01_bara_badhu.jpg",
+      "meme": "memes/HindiDialoguePool/are-kehna-kya-chahte-ho-meme-download-3-idiots.mp4",
+      "title": "Bara Badhu • Sailendra",
+      "durationSec": 2.636,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹2.28 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/02_kangula.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Kangula • Sambeet",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹1.46 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/03_mantra_muugdha.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Mantra Muugdha • Sanoj",
+      "durationSec": 2.6,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.22 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹4.19 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/04_chhaki_suna.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Chhaki Suna • Anubhav",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.5 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹2.89 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/05_shikar.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "Shikar • Amlan",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.5 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹1.60 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/06_dahaan.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Dahaan • Barsha",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Lakh (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹1.99 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/07_jadi.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Jadi • Sailendra",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹9.25 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/08_danger_devdas.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "Danger Devdas • Amlan",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹0.67 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Odia 2026/09_awm.jpg",
+      "meme": "memes/SalmanLongMix/hey-bhagwan-kya-zulm-hai.mp4",
+      "title": "AWM (Agney Weds Minal) • Manoj",
+      "durationSec": 4.967,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹1.5 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹0.15 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

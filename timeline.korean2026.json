@@ -1,0 +1,189 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Korean 2026/02_humint.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Humint (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$16M",
+        "earningLabel": "Box Office",
+        "earning": "$13.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/01_the_kings_warden.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "The King's Warden (2026)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$6.9M",
+        "earningLabel": "Box Office",
+        "earning": "$123M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/04_project_y.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Project Y • Han So-hee",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Admissions",
+        "budget": "140K Tickets",
+        "earningLabel": "Box Office",
+        "earning": "$947K",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/05_salmokji.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Salmokji (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$2.0M",
+        "earningLabel": "Box Office",
+        "earning": "$22.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/06_hope.jpg",
+      "meme": "memes/SalmanLongMix/i-beg-your-pardon.mp4",
+      "title": "Hope • Na Hong-jin",
+      "durationSec": 5.767,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$46M",
+        "earningLabel": "Worldwide",
+        "earning": "$54M",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/03_colony.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Colony • Jun Ji-hyun",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$12M",
+        "earningLabel": "Worldwide",
+        "earning": "$57M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/08_ok_madam_2.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "OK! Madam 2 (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$5.0M",
+        "earningLabel": "Box Office",
+        "earning": "$2.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/07_the_assassins.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "The Assassin(s) • Lee Min-ho",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$12.1M",
+        "earningLabel": "Box Office",
+        "earning": "$26.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/09_tazza_4.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Tazza 4 • Byun Yo-han",
+      "durationSec": 2.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$8.0M",
+        "earningLabel": "Box Office",
+        "earning": "$15.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/10_the_eyes.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "The Eyes • Shin Min-a",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Admissions",
+        "budget": "1.54M Tickets",
+        "earningLabel": "Box Office",
+        "earning": "$11.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "SLEEPER HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Korean 2026/11_final_interview.jpg",
+      "meme": "memes/SalmanLongMix/man-blinking.mp4",
+      "title": "Final Interview (2026)",
+      "durationSec": 3.567,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$3.0M",
+        "earningLabel": "Admissions",
+        "earning": "191K Tickets",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}
