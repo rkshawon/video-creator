@@ -1,0 +1,189 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Japanese 2026/02_all_you_need_is_kill.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "All You Need Is Kill (2026)",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "$741K",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/01_chiikawa.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Chiikawa the Movie (2026)",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "¥19.5B ($120M)",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/04_bad_lieutenant_tokyo.jpg",
+      "meme": "memes/Hollywood/04_gordon_ramsay_rotten.mp4",
+      "title": "Bad Lieutenant: Tokyo (2026)",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Live-Action",
+        "earningLabel": "Box Office",
+        "earning": "$1.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/05_godzilla_minus_zero.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "Godzilla Minus Zero (2026)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$18M",
+        "earningLabel": "Worldwide",
+        "earning": "$135.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/06_labyrinth.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Labyrinth (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "$45.8K",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/03_detective_conan_29.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Detective Conan 29 (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "¥13.7B ($84.6M)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/08_paris_ni_saku_etoile.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Paris ni Saku Étoile (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Rank",
+        "earning": "Missed Top 10",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/07_kingdom_5.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Kingdom 5: Clash of Souls",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Live-Action",
+        "earningLabel": "Box Office",
+        "earning": "¥6.9B ($42.6M)",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/10_cosmic_princess_kaguya.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Cosmic Princess Kaguya! (2026)",
+      "durationSec": 4.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "¥3.6B ($22.2M)",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/09_doraemon_2026.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Doraemon: New Nobita (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Anime Film",
+        "earningLabel": "Box Office",
+        "earning": "$27.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Japanese 2026/11_bayside_shakedown_new.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Bayside Shakedown N.E.W.",
+      "durationSec": 4.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Format",
+        "budget": "Live-Action",
+        "earningLabel": "Box Office",
+        "earning": "¥3.59B ($22.2M)",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

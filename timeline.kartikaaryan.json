@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Kartik Aaryan/pyaar_ka_punchnama_2011.jpg",
+      "meme": "memes/SalmanLongMix/baat-to-sahi-hai.mp4",
+      "title": "Pyaar Ka Punchnama (2011)",
+      "durationSec": 2.633,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹3 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹17.5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/akaash_vani_2013.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Akaash Vani (2013)",
+      "durationSec": 3.433,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹10 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹2.24 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/kaanchi_2014.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "Kaanchi (2014)",
+      "durationSec": 2.867,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹20 Cr (est.)",
+        "earningLabel": "India Net",
+        "earning": "₹3.89 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/pyaar_ka_punchnama_2_2015.jpg",
+      "meme": "memes/BoxOfficeMix/abhi-maza-aayega-na-bhidu.mp4",
+      "title": "Pyaar Ka Punchnama 2 (2015)",
+      "durationSec": 3.6,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹22 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹88.17 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/guest_iin_london_2017.jpg",
+      "meme": "memes/HindiDialoguePool/are-baba-tu-panauti-mat-mar-re.mp4",
+      "title": "Guest iin London (2017)",
+      "durationSec": 3.133,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "₹11.11 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/sonu_ke_titu_ki_sweety_2018.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Sonu Ke Titu Ki Sweety (2018)",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹152–156 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/luka_chuppi_2019.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Luka Chuppi (2019)",
+      "durationSec": 3.133,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹128.6 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/pati_patni_aur_woh_2019.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Pati Patni Aur Woh (2019)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹45 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹118 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/love_aaj_kal_2020.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "Love Aaj Kal (2020)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹52.6 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/bhool_bhulaiyaa_2_2022.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Bhool Bhulaiyaa 2 (2022)",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹65 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹266.88 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/shehzada_2023.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Shehzada (2023)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹65 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹47.43 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/satyaprem_ki_katha_2023.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Satyaprem Ki Katha (2023)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹117.77 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SEMI HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/chandu_champion_2024.jpg",
+      "meme": "memes/SalmanLongMix/man-blinking.mp4",
+      "title": "Chandu Champion (2024)",
+      "durationSec": 3.467,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹70–80 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹88.73 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/bhool_bhulaiyaa_3_2024.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Bhool Bhulaiyaa 3 (2024)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹423.85 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Kartik Aaryan/tu_meri_main_tera_2025.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "Tu Meri Main Tera Main Tera Tu Meri (2025)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹90 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹48.02 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

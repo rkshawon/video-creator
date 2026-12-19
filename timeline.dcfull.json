@@ -18,9 +18,9 @@
     },
     {
       "poster": "posters/DC Full/01_batman_1966.jpg",
-      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
       "title": "Batman (1966)",
-      "durationSec": 4.467,
+      "durationSec": 2.5,
       "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
@@ -50,9 +50,9 @@
     },
     {
       "poster": "posters/DC Full/03_superman_ii_1980.jpg",
-      "meme": "memes/AvengersMix/ye-hui-na-baat.mp4",
+      "meme": "memes/SharedShows/praise_roast/03_kya-baat-hai-sir.mp4",
       "title": "Superman II (1980)",
-      "durationSec": 4.9,
+      "durationSec": 5.233,
       "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
@@ -194,9 +194,9 @@
     },
     {
       "poster": "posters/DC Full/12_catwoman_2004.jpg",
-      "meme": "memes/SalmanLongMix/oh-hell-no-grandpa.mp4",
+      "meme": "memes/SalmanLongMix/oh-hell-no-grandpa-2x.mp4",
       "title": "Catwoman (2004)",
-      "durationSec": 9.65,
+      "durationSec": 6.9,
       "accentColor": "#ef4444",
       "stats": {
         "budgetLabel": "Budget",
@@ -290,9 +290,9 @@
     },
     {
       "poster": "posters/DC Full/18_watchmen_2009.jpg",
-      "meme": "memes/AvengersMix/chiz-badiya-hai-lekin.mp4",
+      "meme": "memes/SharedShows/praise_roast/01_wah-kya-scene-hai.mp4",
       "title": "Watchmen (2009)",
-      "durationSec": 8.3,
+      "durationSec": 6.037,
       "accentColor": "#ef4444",
       "stats": {
         "budgetLabel": "Budget",
@@ -338,9 +338,9 @@
     },
     {
       "poster": "posters/DC Full/21_dark_knight_rises_2012.jpg",
-      "meme": "memes/SharedShows/praise_roast/01_wah-kya-scene-hai.mp4",
+      "meme": "memes/AvengersMix/chiz-badiya-hai-lekin.mp4",
       "title": "The Dark Knight Rises (2012)",
-      "durationSec": 6.037,
+      "durationSec": 8.3,
       "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
@@ -357,15 +357,15 @@
       "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
       "title": "Man of Steel (2013)",
       "durationSec": 2.7,
-      "accentColor": "#f59e0b",
+      "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "$225M",
         "earningLabel": "Worldwide",
         "earning": "$670.1M",
         "verdictLabel": "Verdict",
-        "verdict": "AVERAGE",
-        "verdictTone": "average"
+        "verdict": "HIT",
+        "verdictTone": "hit"
       }
     },
     {
@@ -450,9 +450,9 @@
     },
     {
       "poster": "posters/DC Full/28_shazam_2019.jpg",
-      "meme": "memes/AvengersMix/kid-laughing-in-a-car.mp4",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
       "title": "Shazam! (2019)",
-      "durationSec": 6.3,
+      "durationSec": 3.8,
       "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
@@ -530,9 +530,9 @@
     },
     {
       "poster": "posters/DC Full/33_the_batman_2022.jpg",
-      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
       "title": "The Batman (2022)",
-      "durationSec": 4.4,
+      "durationSec": 4.467,
       "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",

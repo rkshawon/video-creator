@@ -1,0 +1,301 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Chris Evans/not_another_teen_movie_2001.jpg",
+      "meme": "memes/BoxOfficeMix/ah-cheeky-boy.mp4",
+      "title": "Not Another Teen Movie (2001)",
+      "durationSec": 3.667,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$15M",
+        "earningLabel": "Worldwide",
+        "earning": "$66.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/cellular_2004.jpg",
+      "meme": "memes/SalmanLongMix/wait-a-minute-who-are-you.mp4",
+      "title": "Cellular (2004)",
+      "durationSec": 4.167,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$25M",
+        "earningLabel": "Worldwide",
+        "earning": "$57.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/fantastic_four_2005.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Fantastic Four (2005)",
+      "durationSec": 3.133,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$87.5–100M",
+        "earningLabel": "Worldwide",
+        "earning": "$333.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/fantastic_four_2_2007.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Fantastic Four: Rise of the Silver Surfer (2007)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$120–130M",
+        "earningLabel": "Worldwide",
+        "earning": "$301.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/push_2009.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Push (2009)",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$38M",
+        "earningLabel": "Worldwide",
+        "earning": "$48.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/05_captain_america_first_avenger_2011.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Captain America: The First Avenger (2011)",
+      "durationSec": 2.6,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$140M",
+        "earningLabel": "Worldwide",
+        "earning": "$370.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/whats_your_number_2011.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "What's Your Number? (2011)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$20M",
+        "earningLabel": "Worldwide",
+        "earning": "$30.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/06_the_avengers_2012.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "The Avengers (2012)",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$220–225M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.520B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/snowpiercer_2013.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Snowpiercer (2013)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$86.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/09_captain_america_winter_soldier_2014.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Captain America: The Winter Soldier (2014)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170–177M",
+        "earningLabel": "Worldwide",
+        "earning": "$714.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/11_avengers_age_of_ultron_2015.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Avengers: Age of Ultron (2015)",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$365M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.405B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/13_captain_america_civil_war_2016.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Captain America: Civil War (2016)",
+      "durationSec": 3.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.155B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/gifted_2017.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Gifted (2017)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$7M",
+        "earningLabel": "Worldwide",
+        "earning": "$43M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/19_avengers_infinity_war_2018.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Avengers: Infinity War (2018)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$325–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.052B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/22_avengers_endgame_2019.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Avengers: Endgame (2019)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$356–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.943B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/knives_out_2019.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Knives Out (2019)",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$312.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/red_one_2024.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Red One (2024)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200–250M",
+        "earningLabel": "Worldwide",
+        "earning": "$186M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chris Evans/materialists_2025.jpg",
+      "meme": "memes/SalmanLongMix/tell-em-to-bring-me-my-money.mp4",
+      "title": "Materialists (2025)",
+      "durationSec": 2.933,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$20M",
+        "earningLabel": "Worldwide",
+        "earning": "$108M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

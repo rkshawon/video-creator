@@ -1,0 +1,173 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Telugu 2026/01_the_rajasaab.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "The RajaSaab • Prabhas",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹400 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹208 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/05_irumudi.jpg",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
+      "title": "Irumudi • Ravi Teja",
+      "durationSec": 2.7,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹251 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/04_ustaad_bhagat_singh.jpg",
+      "meme": "memes/HindiDialoguePool/mujhe-chakkar-aa-raha-hai.mp4",
+      "title": "Ustaad Bhagat Singh • Pawan",
+      "durationSec": 3.32,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹95 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/03_mana_shankara.jpg",
+      "meme": "memes/BoxOfficeMix/abhi-maza-aayega-na-bhidu.mp4",
+      "title": "Mana Shankara • Chiranjeevi",
+      "durationSec": 3.7,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹125 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹305 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/06_ranabaali.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Ranabaali • Vijay Deverakonda",
+      "durationSec": 2.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹82 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/02_peddi.jpg",
+      "meme": "memes/HindiDialoguePool/chiz-badiya-hai-lekin.mp4",
+      "title": "Peddi • Ram Charan",
+      "durationSec": 8.22,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹325 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹341 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/08_the_paradise.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "The Paradise • Nani",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹175 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹169 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/07_maa_inti_bangaaram.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Maa Inti Bangaaram • Samantha",
+      "durationSec": 3.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹20 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹101 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/10_lenin.jpg",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Lenin • Akhil Akkineni",
+      "durationSec": 2.7,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹50 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹69 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Telugu 2026/09_aakasamlo_oka_tara.jpg",
+      "meme": "memes/SalmanLongMix/baat-to-sahi-hai.mp4",
+      "title": "Aakasamlo Oka Tara • Dulquer",
+      "durationSec": 2.733,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹60 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹82 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    }
+  ]
+}

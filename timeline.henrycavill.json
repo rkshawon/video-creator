@@ -1,0 +1,173 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Henry Cavill/immortals_2011.jpg",
+      "meme": "memes/AvengersMix/ye-hai-hamra-munna.mp4",
+      "title": "Immortals (2011)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$75M",
+        "earningLabel": "Worldwide",
+        "earning": "$226.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/cold_light_of_day_2012.jpg",
+      "meme": "memes/SalmanLongMix/wait-a-minute-who-are-you.mp4",
+      "title": "The Cold Light of Day (2012)",
+      "durationSec": 4.167,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$20M",
+        "earningLabel": "Worldwide",
+        "earning": "$25.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/22_man_of_steel_2013.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Man of Steel (2013)",
+      "durationSec": 2.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$225M",
+        "earningLabel": "Worldwide",
+        "earning": "$670.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/man_from_uncle_2015.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "The Man from U.N.C.L.E. (2015)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$75–84M",
+        "earningLabel": "Worldwide",
+        "earning": "$110M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/23_batman_v_superman_2016.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Batman v Superman (2016)",
+      "durationSec": 3.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–325M",
+        "earningLabel": "Worldwide",
+        "earning": "$874.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/26_justice_league_2017.jpg",
+      "meme": "memes/BoxOfficeMix/this-is-fine.mp4",
+      "title": "Justice League (2017)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$300M",
+        "earningLabel": "Worldwide",
+        "earning": "$661.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/mi_fallout_2018.jpg",
+      "meme": "memes/Hollywood/08_tom_cruise_laugh.mp4",
+      "title": "Mission: Impossible – Fallout (2018)",
+      "durationSec": 4.1,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$178–250M",
+        "earningLabel": "Worldwide",
+        "earning": "$791.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/argylle_2024.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Argylle (2024)",
+      "durationSec": 3.433,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M (est.)",
+        "earningLabel": "Worldwide",
+        "earning": "$96.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/ministry_ungentlemanly_warfare_2024.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "The Ministry of Ungentlemanly Warfare (2024)",
+      "durationSec": 2.867,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$60M",
+        "earningLabel": "Worldwide",
+        "earning": "$29.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Henry Cavill/in_the_grey_2026.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "In the Grey (2026)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$70M",
+        "earningLabel": "Worldwide",
+        "earning": "$27.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

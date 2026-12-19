@@ -1,0 +1,189 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Tamil 2026/02_jana_nayagan.jpg",
+      "meme": "memes/HindiDialoguePool/are-baba-tu-panauti-mat-mar-re.mp4",
+      "title": "Jana Nayagan • Vijay",
+      "durationSec": 3.233,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹350 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹325 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/01_jailer_2.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Jailer 2 • Rajinikanth",
+      "durationSec": 2.667,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹300 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹835 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/07_sardar_2.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Sardar 2 • Karthi",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹100 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹24 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/04_scene.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Scene • Suriya & Naslen",
+      "durationSec": 3.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹30 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹274 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/05_mookuthi_amman_2.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Mookuthi Amman 2 • Nayanthara",
+      "durationSec": 3.533,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹95 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹25.4 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/03_karuppu.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Karuppu • Suriya & Trisha",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹135 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹315 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/09_operation_mole.jpg",
+      "meme": "memes/HindiDialoguePool/kya-gunda-banega-re-tu-meme-download-phir-hera-pheri.mp4",
+      "title": "Operation Mole • Dhanush",
+      "durationSec": 2.736,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹200 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹134 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/08_dc.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "DC • Lokesh Kanagaraj",
+      "durationSec": 3.233,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹25 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹105 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/11_idhayam_murali.jpg",
+      "meme": "memes/SalmanLongMix/akshay-kumar-crying.mp4",
+      "title": "Idhayam Murali • Atharvaa",
+      "durationSec": 2.967,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹35 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹33 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/06_mandaadi.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Mandaadi • Soori & Suhas",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹75 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹138 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Tamil 2026/10_with_love.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "With Love • Abishan",
+      "durationSec": 4.267,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹39 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

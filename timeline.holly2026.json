@@ -1,0 +1,205 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Hollywood 2026/02_the_bride_2026.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "The Bride! (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$85M",
+        "earningLabel": "Worldwide",
+        "earning": "$24.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/03_project_hail_mary_2026.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Project Hail Mary (2026)",
+      "durationSec": 4.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$688.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/04_super_mario_galaxy_2026.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Super Mario Galaxy (2026)",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$110M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.013B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/07_michael_2026.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Michael (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$175M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.029B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/05_devil_wears_prada_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
+      "title": "Devil Wears Prada 2 (2026)",
+      "durationSec": 3.8,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M",
+        "earningLabel": "Worldwide",
+        "earning": "$693.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/06_in_the_grey_2026.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "In the Grey (2026)",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$70M",
+        "earningLabel": "Worldwide",
+        "earning": "$27.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/08_masters_of_the_universe_2026.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Masters of Universe (2026)",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$185M",
+        "earningLabel": "Worldwide",
+        "earning": "$114.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "BOX OFFICE BOMB",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/09_toy_story_5_2026.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Toy Story 5 (2026)",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.150B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/10_supergirl_2026.jpg",
+      "meme": "memes/SalmanLongMix/i-beg-your-pardon.mp4",
+      "title": "Supergirl (2026)",
+      "durationSec": 5.767,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170M",
+        "earningLabel": "Worldwide",
+        "earning": "$126.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/11_moana_2026.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Moana Live-Action (2026)",
+      "durationSec": 3.9,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$323.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/01_the_odyssey_2026.jpg",
+      "meme": "memes/SalmanLongMix/will-smith-thats-hot.mp4",
+      "title": "The Odyssey (2026)",
+      "durationSec": 6.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.811B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Hollywood 2026/12_spider_man_brand_new_day_2026.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "Spider-Man: Brand New Day (2026)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$225M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.535B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

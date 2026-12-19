@@ -1,0 +1,285 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Robert Downey Jr/chaplin_1992.jpg",
+      "meme": "memes/BoxOfficeMix/idhar-zeher-khane-ka-paisa-nahi.mp4",
+      "title": "Chaplin (1992)",
+      "durationSec": 2.6,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$31M",
+        "earningLabel": "Worldwide",
+        "earning": "$12M (US/UK)",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/kiss_kiss_bang_bang_2005.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Kiss Kiss Bang Bang (2005)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$15M",
+        "earningLabel": "Worldwide",
+        "earning": "$15.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/01_iron_man_2008.jpg",
+      "meme": "memes/BoxOfficeMix/i-do-make-art.mp4",
+      "title": "Iron Man (2008)",
+      "durationSec": 3.7,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$150M",
+        "earningLabel": "Worldwide",
+        "earning": "$585.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/tropic_thunder_2008.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "Tropic Thunder (2008)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$90–92M",
+        "earningLabel": "Worldwide",
+        "earning": "$195.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/the_soloist_2009.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "The Soloist (2009)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$60M",
+        "earningLabel": "Worldwide",
+        "earning": "$38.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/sherlock_holmes_2009.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Sherlock Holmes (2009)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$90M",
+        "earningLabel": "Worldwide",
+        "earning": "$524M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/03_iron_man_2_2010.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Iron Man 2 (2010)",
+      "durationSec": 3.133,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$170M",
+        "earningLabel": "Worldwide",
+        "earning": "$623.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/due_date_2010.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Due Date (2010)",
+      "durationSec": 2.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$65M",
+        "earningLabel": "Worldwide",
+        "earning": "$212M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/sherlock_holmes_2_2011.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Sherlock Holmes: A Game of Shadows (2011)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$125M",
+        "earningLabel": "Worldwide",
+        "earning": "$543.8M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/06_the_avengers_2012.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "The Avengers (2012)",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$220–225M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.520B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/07_iron_man_3_2013.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Iron Man 3 (2013)",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.215B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/the_judge_2014.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "The Judge (2014)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$45–50M",
+        "earningLabel": "Worldwide",
+        "earning": "$84.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/11_avengers_age_of_ultron_2015.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Avengers: Age of Ultron (2015)",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$365M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.405B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/13_captain_america_civil_war_2016.jpg",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
+      "title": "Captain America: Civil War (2016)",
+      "durationSec": 3.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250M",
+        "earningLabel": "Worldwide",
+        "earning": "$1.155B",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/19_avengers_infinity_war_2018.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Avengers: Infinity War (2018)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$325–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.052B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Avengers Full/22_avengers_endgame_2019.jpg",
+      "meme": "memes/SalmanLongMix/tell-em-to-bring-me-my-money.mp4",
+      "title": "Avengers: Endgame (2019)",
+      "durationSec": 2.933,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$356–400M",
+        "earningLabel": "Worldwide",
+        "earning": "$2.943B",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Robert Downey Jr/dolittle_2020.jpg",
+      "meme": "memes/SalmanLongMix/bro-what-are-you-talking-about.mp4",
+      "title": "Dolittle (2020)",
+      "durationSec": 4.87,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$175–192.4M",
+        "earningLabel": "Worldwide",
+        "earning": "$251M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

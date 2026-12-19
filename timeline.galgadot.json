@@ -1,0 +1,157 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Gal Gadot/fast_five_2011.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Fast Five (2011)",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$125M",
+        "earningLabel": "Worldwide",
+        "earning": "$630M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Gal Gadot/fast_furious_6_2013.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Fast & Furious 6 (2013)",
+      "durationSec": 4.1,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$160–260M",
+        "earningLabel": "Worldwide",
+        "earning": "$788.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/DC Full/23_batman_v_superman_2016.jpg",
+      "meme": "memes/AvengersMix/aag-to-tum-lagate-ho.mp4",
+      "title": "Batman v Superman (2016)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–325M",
+        "earningLabel": "Worldwide",
+        "earning": "$874.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Gal Gadot/keeping_up_with_the_joneses_2016.jpg",
+      "meme": "memes/SalmanLongMix/crying-then-laughing.mp4",
+      "title": "Keeping Up with the Joneses (2016)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$40M",
+        "earningLabel": "Worldwide",
+        "earning": "$29.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/25_wonder_woman_2017.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Wonder Woman (2017)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$149M",
+        "earningLabel": "Worldwide",
+        "earning": "$824.0M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/26_justice_league_2017.jpg",
+      "meme": "memes/SalmanLongMix/lumbergh-disagree.mp4",
+      "title": "Justice League (2017)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$300M",
+        "earningLabel": "Worldwide",
+        "earning": "$661.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/31_wonder_woman_1984_2020.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Wonder Woman 1984 (2020)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$200M",
+        "earningLabel": "Worldwide",
+        "earning": "$169.6M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Gal Gadot/death_on_the_nile_2022.jpg",
+      "meme": "memes/Hollywood/04_gordon_ramsay_rotten.mp4",
+      "title": "Death on the Nile (2022)",
+      "durationSec": 3.7,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$90–100M",
+        "earningLabel": "Worldwide",
+        "earning": "$137.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Gal Gadot/snow_white_2025.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Snow White (2025)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$271.6M",
+        "earningLabel": "Worldwide",
+        "earning": "$205.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

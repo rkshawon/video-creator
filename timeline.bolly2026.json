@@ -1,0 +1,189 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 8,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Bollywood 2026/04_border_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Border 2 • Sunny & Varun",
+      "durationSec": 4.4,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹175 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹464 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/10_o_romeo_2026.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "O' Romeo • Shahid & Triptii",
+      "durationSec": 3.533,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹101 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/02_dhurandhar_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Dhurandhar 2 • Ranveer Singh",
+      "durationSec": 3.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹250 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,852 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/05_bhooth_bangla_2026.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "Bhooth Bangla • Akshay & Tabu",
+      "durationSec": 4.467,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹247 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/08_eetha_2026.jpg",
+      "meme": "memes/BoxOfficeMix/aur-kuchh-chahiye.mp4",
+      "title": "Eetha • Shraddha Kapoor",
+      "durationSec": 4.267,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹65 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹114 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/12_cocktail_2_2026.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Cocktail 2 • Kriti & Rashmika",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹145 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹146 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/09_alpha_2026.jpg",
+      "meme": "memes/HindiDialoguePool/are-kehna-kya-chahte-ho-meme-download-3-idiots.mp4",
+      "title": "Alpha • Alia Bhatt & Sharvari",
+      "durationSec": 2.736,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹120 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹99 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/06_dhamaal_4_2026.jpg",
+      "meme": "memes/HindiDialoguePool/bade-khatarnak-log-hai-meme-template-rajpal-yadav.mp4",
+      "title": "Dhamaal 4 • Ajay & Arshad",
+      "durationSec": 3.403,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹224 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/03_drishyam_3_2026.jpg",
+      "meme": "memes/BoxOfficeMix/ye-hui-na-baat-2x.mp4",
+      "title": "Drishyam 3 • Ajay Devgn & Tabu",
+      "durationSec": 3.233,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹185 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹577 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/01_ramayana_2026.jpg",
+      "meme": "memes/SharedShows/praise_roast/01_wah-kya-scene-hai.mp4",
+      "title": "Ramayana • Ranbir & Sai Pallavi",
+      "durationSec": 6.037,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2,000 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹1,940 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Bollywood 2026/11_maatrubhumi_2026.jpg",
+      "meme": "memes/HindiDialoguePool/khatam-tata-bye-bye.mp4",
+      "title": "Maatrubhumi • Salman Khan",
+      "durationSec": 6.943,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹150 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹52 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

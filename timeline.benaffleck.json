@@ -1,0 +1,333 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 5,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 6,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Ben Affleck/chasing_amy_1997.jpg",
+      "meme": "memes/AvengersMix/ye-hai-hamra-munna.mp4",
+      "title": "Chasing Amy (1997)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250K",
+        "earningLabel": "Worldwide",
+        "earning": "$12M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/armageddon_1998.jpg",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
+      "title": "Armageddon (1998)",
+      "durationSec": 2.567,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$140M",
+        "earningLabel": "Worldwide",
+        "earning": "$553.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/reindeer_games_2000.jpg",
+      "meme": "memes/SalmanLongMix/why-isnt-it-possible.mp4",
+      "title": "Reindeer Games (2000)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$42M",
+        "earningLabel": "Worldwide",
+        "earning": "$32.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/pearl_harbor_2001.jpg",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
+      "title": "Pearl Harbor (2001)",
+      "durationSec": 3.2,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$140M",
+        "earningLabel": "Worldwide",
+        "earning": "$449.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/changing_lanes_2002.jpg",
+      "meme": "memes/SalmanLongMix/really-walton-goggins.mp4",
+      "title": "Changing Lanes (2002)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$45M",
+        "earningLabel": "Worldwide",
+        "earning": "$94.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/sum_of_all_fears_2002.jpg",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
+      "title": "The Sum of All Fears (2002)",
+      "durationSec": 4.3,
+      "accentColor": "#f59e0b",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$68M",
+        "earningLabel": "Worldwide",
+        "earning": "$194M",
+        "verdictLabel": "Verdict",
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/daredevil_2003.jpg",
+      "meme": "memes/SalmanLongMix/man-blinking.mp4",
+      "title": "Daredevil (2003)",
+      "durationSec": 3.467,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$78M",
+        "earningLabel": "Worldwide",
+        "earning": "$180M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/gigli_2003.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Gigli (2003)",
+      "durationSec": 2.94,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$75.6M",
+        "earningLabel": "Worldwide",
+        "earning": "$7.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/jersey_girl_2004.jpg",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
+      "title": "Jersey Girl (2004)",
+      "durationSec": 3.8,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$35M",
+        "earningLabel": "Worldwide",
+        "earning": "$35.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/surviving_christmas_2004.jpg",
+      "meme": "memes/SalmanLongMix/oh-hell-no-grandpa.mp4",
+      "title": "Surviving Christmas (2004)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$45M",
+        "earningLabel": "Worldwide",
+        "earning": "$15.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/the_town_2010.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "The Town (2010)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$37M",
+        "earningLabel": "Worldwide",
+        "earning": "$154M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/argo_2012.jpg",
+      "meme": "memes/AvengersMix/amitabh-award-clap.mp4",
+      "title": "Argo (2012)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$44.5M",
+        "earningLabel": "Worldwide",
+        "earning": "$232.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/gone_girl_2014.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Gone Girl (2014)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$61M",
+        "earningLabel": "Worldwide",
+        "earning": "$370.9M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/DC Full/23_batman_v_superman_2016.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Batman v Superman (2016)",
+      "durationSec": 2.4,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$250–325M",
+        "earningLabel": "Worldwide",
+        "earning": "$874.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/the_accountant_2016.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "The Accountant (2016)",
+      "durationSec": 4.3,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$44M",
+        "earningLabel": "Worldwide",
+        "earning": "$155.2M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/live_by_night_2016.jpg",
+      "meme": "memes/HindiDialoguePool/bhai-ye-to-shuru-hote-hi-khatam-ho-gaya.mp4",
+      "title": "Live by Night (2016)",
+      "durationSec": 3.433,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$65M",
+        "earningLabel": "Worldwide",
+        "earning": "$22.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/DC Full/26_justice_league_2017.jpg",
+      "meme": "memes/BoxOfficeMix/this-is-fine.mp4",
+      "title": "Justice League (2017)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$300M",
+        "earningLabel": "Worldwide",
+        "earning": "$661.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/the_way_back_2020.jpg",
+      "meme": "memes/SalmanLongMix/disappointment-is-immeasurable.mp4",
+      "title": "The Way Back (2020)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$21–25M",
+        "earningLabel": "Worldwide",
+        "earning": "$15.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/hypnotic_2023.jpg",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
+      "title": "Hypnotic (2023)",
+      "durationSec": 4.1,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$65M",
+        "earningLabel": "Worldwide",
+        "earning": "$16.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Ben Affleck/the_accountant_2_2025.jpg",
+      "meme": "memes/SalmanLongMix/i-beg-your-pardon.mp4",
+      "title": "The Accountant 2 (2025)",
+      "durationSec": 4.3,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$80M",
+        "earningLabel": "Worldwide",
+        "earning": "$103.3M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "defaultImageDurationSec": 4,
+  "defaultMinDurationSec": 2,
+  "defaultMaxDurationSec": 10,
+  "fadeFrames": 6,
+  "showProgressBar": true,
+  "showCounterBadge": true,
+  "segments": [
+    {
+      "poster": "posters/Chinese 2026/02_per_aspera_ad_astra.jpg",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
+      "title": "Per Aspera Ad Astra (2026)",
+      "durationSec": 3.04,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "¥400M",
+        "earningLabel": "Box Office",
+        "earning": "¥80M ($14.8M)",
+        "verdictLabel": "Verdict",
+        "verdict": "DISASTER",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/01_pegasus_3.jpg",
+      "meme": "memes/SalmanLongMix/will-smith-thats-hot.mp4",
+      "title": "Pegasus 3 • Shen Teng",
+      "durationSec": 6.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$80M",
+        "earningLabel": "Box Office",
+        "earning": "$656.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/04_unexpected_family.jpg",
+      "meme": "memes/Hollywood/07_michael_scott_no.mp4",
+      "title": "Unexpected Family • Jackie Chan",
+      "durationSec": 4.2,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Window",
+        "budget": "New Year",
+        "earningLabel": "Box Office",
+        "earning": "$7.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/03_dear_you.jpg",
+      "meme": "memes/AvengersMix/thats-why-hes-the-goat.mp4",
+      "title": "Dear You (2026)",
+      "durationSec": 8.601,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$2.06M",
+        "earningLabel": "Box Office",
+        "earning": "$295.5M",
+        "verdictLabel": "Verdict",
+        "verdict": "ALL TIME BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/06_panda_plan_2.jpg",
+      "meme": "memes/SalmanLongMix/shrek-really.mp4",
+      "title": "Panda Plan 2 • Jackie Chan",
+      "durationSec": 2.5,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "~$25M",
+        "earningLabel": "Box Office",
+        "earning": "$37.7M",
+        "verdictLabel": "Verdict",
+        "verdict": "LOSING",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/05_kung_fu_soccer.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Kung Fu Soccer • Stephen Chow",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$53M",
+        "earningLabel": "Box Office",
+        "earning": "$351.1M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/08_blades_of_the_guardians.jpg",
+      "meme": "memes/Hollywood/10_rdj_eyeroll.mp4",
+      "title": "Blades of the Guardians • Wu Jing",
+      "durationSec": 2.16,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "$100M+",
+        "earningLabel": "Box Office",
+        "earning": "$214.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/07_once_upon_a_time_middle_east.jpg",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
+      "title": "Once Upon a Time in Middle East",
+      "durationSec": 4.633,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Window",
+        "budget": "Summer 2026",
+        "earningLabel": "Box Office",
+        "earning": "$374M",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/09_scare_out.jpg",
+      "meme": "memes/Hollywood/05_dicaprio_cheers.mp4",
+      "title": "Scare Out • Zhang Yimou",
+      "durationSec": 4.2,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Window",
+        "budget": "Spring Fest",
+        "earningLabel": "Box Office",
+        "earning": "$201.4M",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/10_boonie_bears.jpg",
+      "meme": "memes/SalmanLongMix/knuckles-approved.mp4",
+      "title": "Boonie Bears: Hidden Protector",
+      "durationSec": 2.5,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Window",
+        "budget": "Spring Fest",
+        "earningLabel": "Box Office",
+        "earning": "$154M",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Chinese 2026/11_all_wishes_come_true.jpg",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
+      "title": "All Wishes Come True! (2026)",
+      "durationSec": 4.467,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Window",
+        "budget": "Summer 2026",
+        "earningLabel": "Box Office",
+        "earning": "¥2.06B ($288M)",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    }
+  ]
+}

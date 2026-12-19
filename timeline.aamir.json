@@ -10,48 +10,112 @@
   "showCounterBadge": true,
   "segments": [
     {
-      "poster": "posters/Aamir Khan/hit/raja_hindustani_1996.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/01_18_103974064.mp4",
-      "title": "Raja Hindustani (1996)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
+      "poster": "posters/Aamir Khan/hit/qsqt_1988.jpg",
+      "meme": "memes/AvengersMix/amitabh-award-clap.mp4",
+      "title": "Qayamat Se Qayamat Tak (1988)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹6 Cr",
+        "budget": "₹2.5 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹76 Cr",
+        "earning": "₹5 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "BLOCKBUSTER",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Aamir Khan/hit/dil_1990.jpg",
+      "meme": "memes/HindiDialoguePool/mereko-toh-aisa-dhak-dhak-ho-rela-hai.mp4",
+      "title": "Dil (1990)",
+      "durationSec": 2.686,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹20 Cr (est.)",
+        "verdictLabel": "Verdict",
+        "verdict": "SUPER HIT",
+        "verdictTone": "blockbuster"
+      }
+    },
+    {
+      "poster": "posters/Aamir Khan/hit/andaz_apna_apna_1994.jpg",
+      "meme": "memes/SalmanLongMix/nana-patekar-laughing.mp4",
+      "title": "Andaz Apna Apna (1994)",
+      "durationSec": 2.4,
+      "accentColor": "#ef4444",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹2.9 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹8.65 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "FLOP",
+        "verdictTone": "flop"
+      }
+    },
+    {
+      "poster": "posters/Aamir Khan/hit/rangeela_1995.jpg",
+      "meme": "memes/BoxOfficeMix/wooo-yeah-baby.mp4",
+      "title": "Rangeela (1995)",
+      "durationSec": 4.1,
+      "accentColor": "#22c55e",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹4.5 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹33.4 Cr",
+        "verdictLabel": "Verdict",
+        "verdict": "HIT",
+        "verdictTone": "hit"
+      }
+    },
+    {
+      "poster": "posters/Aamir Khan/hit/raja_hindustani_1996.jpg",
+      "meme": "memes/BoxOfficeMix/jahanpanah-tussi-great-ho.mp4",
+      "title": "Raja Hindustani (1996)",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
+      "stats": {
+        "budgetLabel": "Budget",
+        "budget": "₹5.75 Cr",
+        "earningLabel": "Worldwide",
+        "earning": "₹76.34 Cr",
         "verdictLabel": "Verdict",
         "verdict": "ALL-TIME BLOCKBUSTER",
         "verdictTone": "blockbuster"
       }
     },
     {
-      "poster": "posters/Aamir Khan/hit/ishq_1997.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/02_11_candid_iv.mp4",
-      "title": "Ishq (1997)",
-      "durationSec": 4.2,
-      "accentColor": "#22c55e",
+      "poster": "posters/Aamir Khan/hit/ghulam_1998.jpg",
+      "meme": "memes/SalmanLongMix/baat-to-sahi-hai.mp4",
+      "title": "Ghulam (1998)",
+      "durationSec": 2.633,
+      "accentColor": "#f59e0b",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹11 Cr",
+        "budget": "₹7.5 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹46 Cr",
+        "earning": "₹24.2 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "SUPER HIT",
-        "verdictTone": "hit"
+        "verdict": "ABOVE AVERAGE",
+        "verdictTone": "average"
       }
     },
     {
-      "poster": "posters/Aamir Khan/hit/ghulam_1998.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/03_dorm_smile.mp4",
-      "title": "Ghulam (1998)",
-      "durationSec": 3.65,
+      "poster": "posters/Aamir Khan/hit/sarfarosh_1999.jpg",
+      "meme": "memes/BoxOfficeMix/kya-baat-hai-sir.mp4",
+      "title": "Sarfarosh (1999)",
+      "durationSec": 4.3,
       "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹7 Cr",
+        "budget": "₹8 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹27 Cr",
+        "earning": "₹33.46 Cr",
         "verdictLabel": "Verdict",
         "verdict": "HIT",
         "verdictTone": "hit"
@@ -59,15 +123,15 @@
     },
     {
       "poster": "posters/Aamir Khan/flop/mela_2000.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/04_ghajini_p1.mp4",
+      "meme": "memes/SalmanLongMix/big-guy-laughing.mp4",
       "title": "Mela (2000)",
-      "durationSec": 3.85,
+      "durationSec": 3.8,
       "accentColor": "#ef4444",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹18 Cr",
+        "budget": "₹18 Cr (est.)",
         "earningLabel": "Worldwide",
-        "earning": "₹25 Cr",
+        "earning": "₹25 Cr (est.)",
         "verdictLabel": "Verdict",
         "verdict": "FLOP",
         "verdictTone": "flop"
@@ -75,111 +139,95 @@
     },
     {
       "poster": "posters/Aamir Khan/hit/lagaan_2001.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/05_13_eid_media_iv.mp4",
+      "meme": "memes/BoxOfficeMix/ronaldo-celebrate-crowd.mp4",
       "title": "Lagaan (2001)",
-      "durationSec": 4.2,
+      "durationSec": 3.4,
       "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "₹25 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹66 Cr",
+        "earning": "₹65.97 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "HIT (OSCAR NOMINEE)",
+        "verdict": "HIT",
         "verdictTone": "hit"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/dil_chahta_hai_2001.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/06_acha-humko-sikha-riya-hai.mp4",
+      "meme": "memes/BoxOfficeMix/kombucha-girl.mp4",
       "title": "Dil Chahta Hai (2001)",
-      "durationSec": 2.15,
-      "accentColor": "#22c55e",
+      "durationSec": 4.3,
+      "accentColor": "#f59e0b",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹14 Cr",
+        "budget": "₹8 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹40 Cr",
+        "earning": "₹39.72 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "SEMI-HIT (CULT CLASSIC)",
-        "verdictTone": "hit"
+        "verdict": "ABOVE AVERAGE",
+        "verdictTone": "average"
       }
     },
     {
       "poster": "posters/Aamir Khan/flop/mangal_pandey_2005.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/07_ex_aamir_satyamev_cry.mp4",
-      "title": "Mangal Pandey (2005)",
-      "durationSec": 4.2,
-      "accentColor": "#ef4444",
+      "meme": "memes/BoxOfficeMix/baal-baal-bach-gaya.mp4",
+      "title": "Mangal Pandey: The Rising (2005)",
+      "durationSec": 2.6,
+      "accentColor": "#f59e0b",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "₹37 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹52 Cr",
+        "earning": "₹52.57 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "FLOP",
-        "verdictTone": "flop"
+        "verdict": "AVERAGE",
+        "verdictTone": "average"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/rang_de_basanti_2006.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/08_01_pk_success_iv.mp4",
+      "meme": "memes/BoxOfficeMix/aag-laga-di.mp4",
       "title": "Rang De Basanti (2006)",
-      "durationSec": 4.2,
-      "accentColor": "#22c55e",
+      "durationSec": 2.567,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹20 Cr",
+        "budget": "₹25 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹98 Cr",
+        "earning": "₹97.90 Cr",
         "verdictLabel": "Verdict",
         "verdict": "SUPER HIT",
-        "verdictTone": "hit"
-      }
-    },
-    {
-      "poster": "posters/Aamir Khan/hit/fanaa_2006.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/09_05_kwk5_dangal.mp4",
-      "title": "Fanaa (2006)",
-      "durationSec": 4.2,
-      "accentColor": "#22c55e",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹30 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹103 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "SUPER HIT",
-        "verdictTone": "hit"
+        "verdictTone": "blockbuster"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/taare_zameen_par_2007.png",
-      "meme": "memes/Aamir Khan/dialogue_final/10_21_3008613.mp4",
+      "meme": "memes/BoxOfficeMix/nice-made-me-happy.mp4",
       "title": "Taare Zameen Par (2007)",
-      "durationSec": 4.2,
-      "accentColor": "#22c55e",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "₹12 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹98 Cr",
+        "earning": "₹98.48 Cr",
         "verdictLabel": "Verdict",
         "verdict": "SUPER HIT",
-        "verdictTone": "hit"
+        "verdictTone": "blockbuster"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/ghajini_2008.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/11_16_66512224.mp4",
+      "meme": "memes/SalmanLongMix/tell-em-to-bring-me-my-money.mp4",
       "title": "Ghajini (2008)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
+      "durationSec": 2.933,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹45 Cr",
+        "budget": "₹52 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹232 Cr",
+        "earning": "₹194.58 Cr",
         "verdictLabel": "Verdict",
         "verdict": "ALL-TIME BLOCKBUSTER",
         "verdictTone": "blockbuster"
@@ -187,63 +235,47 @@
     },
     {
       "poster": "posters/Aamir Khan/hit/3_idiots_2009.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/12_Kaise-can-you-explain-meme-download-3-Idiots.mp4",
+      "meme": "memes/BoxOfficeMix/miracle-miracle.mp4",
       "title": "3 Idiots (2009)",
-      "durationSec": 4.3,
-      "accentColor": "#9333ea",
+      "durationSec": 2.6,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "₹55 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹460 Cr",
+        "earning": "₹400.61 Cr",
         "verdictLabel": "Verdict",
         "verdict": "ALL-TIME BLOCKBUSTER",
         "verdictTone": "blockbuster"
       }
     },
     {
-      "poster": "posters/Aamir Khan/flop/dhobi_ghat_2011.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/13_ghajini_p2.mp4",
-      "title": "Dhobi Ghat (2011)",
-      "durationSec": 3.85,
-      "accentColor": "#f59e0b",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹12 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹26 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "BELOW AVERAGE",
-        "verdictTone": "average"
-      }
-    },
-    {
       "poster": "posters/Aamir Khan/hit/dhoom_3_2013.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/14_19_180047763.mp4",
+      "meme": "memes/BoxOfficeMix/paisa-hi-paisa-hoga.mp4",
       "title": "Dhoom 3 (2013)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
+      "durationSec": 3.2,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹125 Cr",
+        "budget": "₹100 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹558 Cr",
+        "earning": "₹556.74 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "ALL-TIME BLOCKBUSTER",
+        "verdict": "BLOCKBUSTER",
         "verdictTone": "blockbuster"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/pk_2014.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/15_11_156128622.mp4",
+      "meme": "memes/BoxOfficeMix/oh-my-god-its-happening.mp4",
       "title": "PK (2014)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
+      "durationSec": 4.3,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹85 Cr",
+        "budget": "₹122 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹770 Cr",
+        "earning": "₹769.89 Cr",
         "verdictLabel": "Verdict",
         "verdict": "ALL-TIME BLOCKBUSTER",
         "verdictTone": "blockbuster"
@@ -251,31 +283,15 @@
     },
     {
       "poster": "posters/Aamir Khan/hit/dangal_2016.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/16_24_66509642.mp4",
+      "meme": "memes/AvengersMix/messi-trophy-lift.mp4",
       "title": "Dangal (2016)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
+      "durationSec": 4.1,
+      "accentColor": "#a855f7",
       "stats": {
         "budgetLabel": "Budget",
         "budget": "₹70 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹2,070 Cr",
-        "verdictLabel": "Verdict",
-        "verdict": "ALL-TIME BLOCKBUSTER",
-        "verdictTone": "blockbuster"
-      }
-    },
-    {
-      "poster": "posters/Aamir Khan/hit/secret_superstar_2017.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/17_03_dangal_open_iv.mp4",
-      "title": "Secret Superstar (2017)",
-      "durationSec": 4.2,
-      "accentColor": "#9333ea",
-      "stats": {
-        "budgetLabel": "Budget",
-        "budget": "₹15 Cr",
-        "earningLabel": "Worldwide",
-        "earning": "₹903 Cr",
+        "earning": "₹1,968–2,200 Cr",
         "verdictLabel": "Verdict",
         "verdict": "ALL-TIME BLOCKBUSTER",
         "verdictTone": "blockbuster"
@@ -283,47 +299,47 @@
     },
     {
       "poster": "posters/Aamir Khan/flop/thugs_of_hindostan_2018.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/18_ex_aamir_bajrangi_cry.mp4",
+      "meme": "memes/BoxOfficeMix/michael-scott-no-god-no.mp4",
       "title": "Thugs of Hindostan (2018)",
-      "durationSec": 4.2,
+      "durationSec": 4.1,
       "accentColor": "#ef4444",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹240 Cr",
+        "budget": "₹200–300 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹160 Cr",
+        "earning": "₹322.07 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "DISASTER / FLOP",
+        "verdict": "DISASTER",
         "verdictTone": "flop"
       }
     },
     {
       "poster": "posters/Aamir Khan/flop/laal_singh_chaddha_2022.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/19_10_lsc_iv.mp4",
+      "meme": "memes/BoxOfficeMix/emotional-damage.mp4",
       "title": "Laal Singh Chaddha (2022)",
-      "durationSec": 4.2,
+      "durationSec": 2.94,
       "accentColor": "#ef4444",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹180 Cr",
+        "budget": "₹275 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹130 Cr",
+        "earning": "₹132.03 Cr",
         "verdictLabel": "Verdict",
-        "verdict": "FLOP",
+        "verdict": "DISASTER",
         "verdictTone": "flop"
       }
     },
     {
       "poster": "posters/Aamir Khan/hit/sitaare_zameen_par_2025.jpg",
-      "meme": "memes/Aamir Khan/dialogue_final/20_ladakh_smile.mp4",
+      "meme": "memes/SalmanLongMix/abhi-hum-zinda-hai.mp4",
       "title": "Sitaare Zameen Par (2025)",
-      "durationSec": 3.65,
+      "durationSec": 2.4,
       "accentColor": "#22c55e",
       "stats": {
         "budgetLabel": "Budget",
-        "budget": "₹100 Cr",
+        "budget": "₹122 Cr",
         "earningLabel": "Worldwide",
-        "earning": "₹250 Cr",
+        "earning": "₹266.49 Cr",
         "verdictLabel": "Verdict",
         "verdict": "HIT",
         "verdictTone": "hit"
